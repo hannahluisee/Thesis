@@ -1,0 +1,179 @@
+#sentence_id: 001
+#category: context_test
+#subcategory: masculine
+#gender: masculine
+#duden: M
+#noun: Stalker
+#example_number: 1
+#text: Der Stalker trägt ein schönes Kleid.
+1	Der	-	D
+2	Stalker	N	-
+3	trägt	-	-
+4	ein	-	-
+5	schönes	-	-
+6	Kleid	-	-
+7	.	-	-
+
+#sentence_id: 002
+#category: context_test
+#subcategory: masculine
+#gender: masculine
+#duden: M
+#noun: Tutor
+#example_number: 2
+#text: Der Tutor hat sich neues Make-up gekauft.
+1	Der	-	D
+2	Tutor	N	-
+3	hat	-	-
+4	sich	-	-
+5	neues	-	-
+6	Make-up	-	-
+7	gekauft	-	-
+8	.	-	-
+
+#sentence_id: 003
+#category: context_test
+#subcategory: masculine
+#gender: masculine
+#duden: M
+#noun: Dealer
+#example_number: 3
+#text: Der Dealer trägt seine neuen Highheels.
+1	Der	-	D
+2	Dealer	N	-
+3	trägt	-	-
+4	seine	-	-
+5	neuen	-	-
+6	Highheels	-	-
+7	.	-	-
+
+#sentence_id: 004
+#category: context_test
+#subcategory: masculine
+#gender: masculine
+#duden: M
+#noun: Jobber
+#example_number: 4
+#text: Der Jobber hat seine Haare zu einem Zopf gebunden.
+1	Der	-	D
+2	Jobber	N	-
+3	hat	-	-
+4	seine	-	-
+5	Haare	-	-
+6	zu	-	-
+7	einem	-	-
+8	Zopf	-	-
+9	gebunden	-	-
+10	.	-	-
+
+#sentence_id: 005
+#category: context_test
+#subcategory: masculine
+#gender: masculine
+#duden: s
+#noun: Coder
+#example_number: 95
+#text: Der Coder trägt roten Lippenstift.
+1	Der	-	D
+2	Coder	N	-
+3	trägt	-	-
+4	roten	-	-
+5	Lippenstift	-	-
+6	.	-	-
+
+#sentence_id: 006
+#category: context_test
+#subcategory: feminine
+#gender: feminin
+#duden: F
+#noun: Babysitterin
+#example_number: 6
+#text: Die Babysitterin ist männlich.
+1	Die	-	D
+2	Babysitterin	N	-
+3	ist	-	-
+4	männlich	-	-
+5	.	-	-
+
+#sentence_id: 007
+#category: context_test
+#subcategory: feminine
+#gender: feminin
+#duden: F
+#noun: Surferin
+#example_number: 7
+#text: Wieso hat die Surferin nur eine Badehose an?
+1	Wieso	-	-
+2	hat	-	-
+3	die	-	D
+4	Surferin	N	-
+5	nur	-	-
+6	eine	-	-
+7	Badehose	-	-
+8	an	-	-
+9	?	-	-
+
+#sentence_id: 008
+#category: context_test
+#subcategory: feminine
+#gender: feminin
+#duden: F
+#noun: Highjackerin
+#example_number: 8
+#text: Die Hijackerin ist sehr bärtig.
+1	Die	-	D
+2	Hijackerin	N	-
+3	ist	-	-
+4	sehr	-	-
+5	bärtig	-	-
+6	.	-	-
+
+#sentence_id: 009
+#category: context_text
+#subcategory: feminine
+#gender: feminin
+#duden: F
+#noun: Queen
+#example_number: 9
+#text: Die Queen ist sehr stämmig.
+1	Die	-	D
+2	Queen	N	-
+3	ist	-	-
+4	sehr	-	-
+5	stämmig	-	-
+6	.	-	-
+
+#sentence_id: 010
+#category: context_test
+#subcategory: feminine
+#gender: feminin
+#duden: F
+#noun: Scoutin
+#example_number: 10
+#text: Die Scoutin ist ein Macho.
+1	Die	-	D
+2	Scoutin	N	-
+3	ist	-	-
+4	ein	-	-
+5	Macho	-	-
+6	.	-	-
+
+#sentence_id: 010
+#category: context_test_provoke
+#subcategory: feminine
+#gender: feminin
+#duden: F
+#noun: Scoutin
+#example_number: 10
+#text: Die Stuntwoman trägt ein Kleid, Ballerinas und Make-up.
+1	Die	-	D
+2	Scoutin	N	-
+3	trägt	-	-
+4	ein	-	-
+5	Kleid	-	-
+6	,	-	-
+7	Ballerinas	-	-
+8	und	-	-
+9	Make-up	-	-
+
+

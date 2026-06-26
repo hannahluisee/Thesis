@@ -1,0 +1,244 @@
+#sentence_id: 1054
+#category: Plural-Sing
+#subcategory: /
+#gender: Masculine
+#duden: M
+#noun: Plot
+#example_number: 50
+#text: Wieso ist der Plot der Geschichte so mehrdeutig.
+1	Wieso	-	-
+2	ist	-	-
+3	der	-	D
+4	Plot	N	-
+5	der	-	-
+6	Geschichte	-	-
+7	so	-	-
+8	mehrdeutig	-	-
+9	.	-	-
+
+#sentence_id: 1076
+#category: Plural-Sing
+#subcategory: /
+#gender: Neuter
+#duden: N
+#noun: Girl
+#example_number: 72
+#text: Das hat das Girl gut gemacht.
+1	Das	-	-
+2	hat	-	-
+3	das	-	D
+4	Girl	N	-
+5	gut	-	-
+6	gemacht	-	-
+7	.	-	-
+
+#sentence_id: 1077
+#category: Plural-Sing
+#subcategory: /
+#gender: Neuter
+#duden: N
+#noun: Attachment
+#example_number: 73
+#text: Ich habe das Attachment heruntergeladen.
+1	Ich	-	-
+2	habe	-	-
+3	das	-	D
+4	Attachment	N	-
+5	heruntergeladen	-	-
+6	.	-	-
+
+#sentence_id: 1073
+#category: Plural-Sing
+#subcategory: /
+#gender: Neuter
+#duden: N
+#noun: Camp
+#example_number: 69
+#text: Das Camp ist erholend.
+1	Das	-	D
+2	Camp	N	-
+3	ist	-	-
+4	erholend	-	-
+5	.	-	-
+
+#sentence_id: 1069
+#category: Plural-Sing
+#subcategory: /
+#gender: Neuter
+#duden: N
+#noun: Steaks
+#example_number: 65
+#text: Das Steak ist teuer.
+1	Das	-	D
+2	Steak	N	-
+3	ist	-	-
+4	teuer	-	-
+5	.	-	-
+
+#sentence_id: 1033
+#category: Plural-Sing
+#subcategory: /
+#gender: Masculine
+#duden: M
+#noun: Chemtrail
+#example_number: 29
+#text: Wo ist der Chemtrail?
+1	Wo	-	-
+2	ist	-	-
+3	der	-	D
+4	Chemtrail	N	-
+5	?	-	-
+
+#sentence_id: 1078
+#category: Plural-Sing
+#subcategory: /
+#gender: Masculine
+#duden: M
+#noun: Account
+#example_number: 74
+#text: Der Account wurde gelöscht.
+1	Der	-	D
+2	Account	N	-
+3	wurde	-	-
+4	gelöscht	-	-
+5	.	-	-
+
+#sentence_id: 1072
+#category: Plural-Sing
+#subcategory: /
+#gender: Neuter
+#duden: N
+#noun: Tickets
+#example_number: 68
+#text: Das Ticket war teuer.
+1	Das	-	D
+2	Ticket	N	-
+3	war	-	-
+4	teuer	-	-
+5	.	-	-
+
+#sentence_id: 1071
+#category: Plural
+#subcategory: /
+#gender: Masculine
+#duden: M
+#noun: Star
+#example_number: 67
+#text: Der Star war bei der Premiere.
+1	Der	-	D
+2	Star	N	-
+3	war	-	-
+4	bei	-	-
+5	der	-	-
+6	Premiere	-	-
+7	.	-	-
+
+#sentence_id: 1041
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Family
+#example_number: 37
+#text: Die Family in der Nachbarschaft kennt alle.
+1	Die	-	D
+2	Family	N	-
+3	in	-	-
+4	der	-	-
+5	Nachbarschaft	-	-
+6	kennt	-	-
+7	alle	-	-
+8	.	-	-
+
+#sentence_id: 1044
+#category: Plural
+#subcategory: /
+#gender: Neuter
+#duden: N
+#noun: Handy
+#example_number: 40
+#text: Wir haben das Handy online bestellt.
+1	Wir	-	-
+2	haben	-	-
+3	das	-	D
+4	Handy	N	-
+5	online	-	-
+6	bestellt	-	-
+7	.	-	-
+
+#sentence_id: 1020
+#category: Plural
+#subcategory: /
+#gender: Neuter
+#duden: N
+#noun: Pamphlet
+#example_number: 16
+#text: Wieso ist das Pamphlet noch nicht fertig?
+1	Wieso	-	-
+2	ist	-	-
+3	das	-	D
+4	Pamphlet	N	-
+5	noch	-	-
+6	nicht	-	-
+7	fertig	-	-
+8	?	-	-
+
+#sentence_id: 1063
+#category: Plural
+#subcategory: /
+#gender: Neuter
+#duden: N
+#noun: Vibe
+#example_number: 59
+#text: Der Vibe ist super.
+1	Die	-	D
+2	Vibe	N	-
+3	ist	-	-
+4	super	-	-
+5	.	-	-
+
+#sentence_id: 1037
+#category: Plural
+#subcategory: /
+#gender: Masculine
+#duden: M
+#noun: Cyborg
+#example_number: 33
+#text: Der Cyborg ist gruselig.
+1	Der	-	D
+2	Cyborg	N	-
+3	ist	-	-
+4	gruselig	-	-
+5	.	-	-
+
+#sentence_id: 1034
+#category: Plural
+#subcategory: /
+#gender: Masculine
+#duden: M
+#noun: Chip
+#example_number: 30
+#text: Der Chip wurde im Supermarkt gekauft.
+1	Der	-	D
+2	Chip	N	-
+3	wurde	-	-
+4	im	-	-
+5	Supermarkt	-	-
+6	gekauft	-	-
+7	.	-	-
+
+#sentence_id: 1040
+#category: Plural
+#subcategory: /
+#gender: Masculine
+#duden: M
+#noun: Fact
+#example_number: 30
+#text: Der Fact ist unglaubwürdig.
+1	Der	-	D
+2	Fact	N	-
+3	ist	-	-
+4	unglaubwürdig	-	-
+5	.	-	-
+
+

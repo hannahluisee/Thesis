@@ -1,0 +1,4162 @@
+#sentence_id: 450
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Bartender
+#example_number: 58
+#text: Wieso hat der Bartender keine Eiswürfel in meinen Drink getan?
+1	Wieso	-	-
+2	hat	-	-
+3	der	-	D
+4	Bartender	N	-
+5	keine	-	-
+6	Eiswürfel	-	-
+7	in	-	-
+8	meinen	-	-
+9	Drink	-	-
+10	getan	-	-
+11	?	-	-
+
+#sentence_id: 25
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Cliffhanger
+#example_number: 25
+#text: Der Cliffhanger war wirklich spannend.
+1	Der	-	D
+2	Cliffhanger	N	-
+3	war	-	-
+4	wirklich	-	-
+5	spannend	-	-
+6	.	-	-
+
+#sentence_id: 350
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Scientistin
+#example_number: 54
+#text: Wieso hat die Scientistin noch keine Fortschritte gemacht?
+1	Wieso	-	-
+2	hat	-	-
+3	die	-	D
+4	Scientistin	N	-
+5	noch	-	-
+6	keine	-	-
+7	Fortschritte	-	-
+8	gemacht	-	-
+9	?	-	-
+
+#sentence_id: 671
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Device
+#example_number: 20
+#text: Das Device hat uns bei der Arbeit geholfen.
+#translation: Gerät
+1	Das	-	D
+2	Device	N	-
+3	hat	-	-
+4	uns	-	-
+5	bei	-	-
+6	der	-	-
+7	Arbeit	-	-
+8	geholfen	-	-
+9	.	-	-
+
+#sentence_id: 18
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Producer
+#example_number: 18
+#text: Wo war der Producer während des Meetings?
+1	Wo	-	-
+2	war	-	-
+3	der	-	D
+4	Producer	N	-
+5	während	-	-
+6	des	-	-
+7	Meetings	-	-
+8	?	-	-
+
+#sentence_id: 24
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Reader
+#example_number: 24
+#text: Der Reader liegt auf dem Nachttisch.
+1	Der	-	D
+2	Reader	N	-
+3	liegt	-	-
+4	auf	-	-
+5	dem	-	-
+6	Nachttisch	-	-
+7	.	-	-
+
+#sentence_id: 442
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Marketer
+#example_number: 50
+#text: Keiner hat mir gesagt, dass der Marketer nichts drauf hat.
+1	Keiner	-	-
+2	hat	-	-
+3	mir	-	-
+4	gesagt	-	-
+5	,	-	-
+6	dass	-	-
+7	der	-	D
+8	Marketer	N	-
+9	nichts	-	-
+10	drauf	-	-
+11	hat	-	-
+12	.	-	-
+
+#sentence_id: 158
+#category: morphological_mapping
+#subcategory: -ity
+#gender: feminin
+#duden: /
+#noun: Authority
+#example_number: 5
+#text: Die Authority hat das so entschieden.
+1	Die	-	D
+2	Authority	N	-
+3	hat	-	-
+4	das	-	-
+5	so	-	-
+6	entschieden	-	-
+7	.	-	-
+
+#sentence_id: 67
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Recruiting
+#example_number: 7
+#text: Das Recruiting neuer Mitarbeiter ist in Arbeit
+1	Das	-	D
+2	Recruiting	N	-
+3	neuer	-	-
+4	Mitarbeieter	-	-
+5	ist	-	-
+6	in	-	-
+7	Arbeit	-	-
+
+#sentence_id: 407
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Surfer
+#example_number: 15
+#text: Wie viele Wellen wird der Surfer heute reiten?
+1	Wie	-	-
+2	viele	-	-
+3	Wellen	-	-
+4	wird	-	-
+5	der	-	D
+6	Surfer	N	-
+7	heute	-	-
+8	reiten	-	-
+9	?	-	-
+
+#sentence_id: 91
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Public-Viewing
+#example_number: 31
+#text: Das Public-Viewing war gestern.
+1	Das	-	D
+2	Public-Viewing	N	-
+3	war	-	-
+4	gestern	-	-
+5	.	-	-
+
+#sentence_id: 625
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Soap
+#example_number: 54
+#text: Ich habe mir die Soap im Fernsehen angesehen.
+#translation: Seife
+1	Ich	-	-
+2	habe	-	-
+3	mir	-	-
+4	die	-	D
+5	Soap	N	-
+6	im	-	-
+7	Fernsehen	-	-
+8	angesehen	-	-
+9	.	-	-
+
+#sentence_id: 534
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Yuppie
+#example_number: 1
+#text: Der eine Yuppie sieht aus wie alle anderen.
+#translation: (Junger) Stadtmensch
+1	Der	-	D
+2	eine	-	-
+3	Yuppie	N	-
+4	sieht	-	-
+5	aus	-	-
+6	wie	-	-
+7	alle	-	-
+8	anderen	-	-
+9	.	-	-
+
+#sentence_id: 72
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Carsharing
+#example_number: 12
+#text: Das Carsharing dient der Ressourcenschonung.
+1	Das	-	D
+2	Carsharing	N	-
+3	dient	-	-
+4	der	-	-
+5	Ressourcenschonung	-	-
+6	.	-	-
+
+#sentence_id: 177
+#category: morphological_mapping
+#subcategory: -ity
+#gender: feminin
+#duden: /
+#noun: Quality
+#example_number: 24
+#text: Wir haben uns die Quality vor dem Kauf nicht genau angesehen.
+1	Wir	-	-
+2	haben	-	-
+3	uns	-	-
+4	die	-	D
+5	Quality	N	-
+6	vor	-	-
+7	dem	-	-
+8	Kauf	-	-
+9	nicht	-	-
+10	genau	-	-
+11	angesehen	-	-
+12	.	-	-
+
+#sentence_id: 108
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Greenwashing
+#example_number: 48
+#text: Das Greenwashing ist ein Problem vieler Firmen.
+1	Das	-	D
+2	Greenwashing	N	-
+3	ist	-	-
+4	ein	-	-
+5	Problem	-	-
+6	vieler	-	-
+7	Firmen	-	-
+8	.	-	-
+
+#sentence_id: 812
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Scan
+#example_number: 81
+#text: Der Scan war nicht eindeutig.
+1	Der	-	D
+2	Scan	N	-
+3	war	-	-
+4	nicht	-	-
+5	eindeutig	-	-
+6	.	-	-
+
+#sentence_id: 280
+#category: morphological_mapping
+#subcategory: -ness
+#gender: feminin
+#duden: /
+#noun: Kindness
+#example_number: 23
+#text: Die Kindness unserer Mitarbeiter gegenüber den Kunden liegt uns besonders am Herzen.
+1	Die	-	D
+2	Kindness	N	-
+3	unserer	-	-
+4	Mitarbeiter	-	-
+5	gegenüber	-	-
+6	den	-	-
+7	Kunden	-	-
+8	liegt	-	-
+9	uns	-	-
+10	besonders	-	-
+11	am	-	-
+12	Herzen	-	-
+13	.	-	-
+
+#sentence_id: 136
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Multiprogramming
+#example_number: 76
+#text: Wieso hat er das Multiprogramming noch nie ausprobiert?
+1	Wieso	-	-
+2	hat	-	-
+3	eer	-	-
+4	das	-	D
+5	Multiprogramming	N	-
+6	noch	-	-
+7	nie	-	-
+8	ausprobiert	-	-
+9	?	-	-
+
+#sentence_id: 260
+#category: morphological_mapping
+#subcategory: -ness
+#gender: feminin
+#duden: F
+#noun: Cleverness
+#example_number: 3
+#text: Die Cleverness der Kinder ist unglaublich.
+1	Die	-	D
+2	Cleverness	N	-
+3	der	-	-
+4	Kinder	-	-
+5	ist	-	-
+6	unglaublich	-	-
+7	.	-	-
+
+#sentence_id: 856
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Bigfoot
+#example_number: 35
+#text: Warum hat der Bigfoot Spuren im Schnee hinterlassen?
+1	Warum	-	-
+2	hat	-	-
+3	der	-	D
+4	Bigfoot	N	-
+5	Spuren	-	-
+6	im	-	-
+7	Schnee	-	-
+8	hinterlassen	-	-
+9	?	-	-
+
+#sentence_id: 819
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Bot
+#example_number: 88
+#text: Der Bot hat den Satz generiert.
+1	Der	-	D
+2	Bot	N	-
+3	hat	-	-
+4	den	-	-
+5	Satz	-	-
+6	generiert	-	-
+7	.	-	-
+
+#sentence_id: 304
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Hostess
+#example_number: 7
+#text: Die Hostess kümmert sich um die Gäste.
+1	Die	-	D
+2	Hostess	N	-
+3	kümmert	-	-
+4	sich	-	-
+5	um	-	-
+6	die	-	-
+7	Gäste	-	-
+8	.	-	-
+
+#sentence_id: 607
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Folklore
+#example_number: 36
+#text: Die Folklore gefällt vielen.
+#translation: Volksmusik/-geschichte
+1	Die	-	D
+2	Folklore	N	-
+3	gefällt	-	-
+4	vielen	-	-
+5	.	-	-
+
+#sentence_id: 229
+#category: morphological_mapping
+#subcategory: -ion
+#gender: feminin
+#duden: /
+#noun: Corporation
+#example_number: 25
+#text: Die Corporation ist pleite.
+1	Die	-	D
+2	Corporation	N	-
+3	ist	-	-
+4	pleite	-	-
+5	.	-	-
+
+#sentence_id: 51
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Harvester
+#example_number: 51
+#text: Der Harvester hilft uns bei der Ernte
+1	Der	-	D
+2	Harvester	N	-
+3	hilft	-	-
+4	uns	-	-
+5	bei	-	-
+6	der	-	-
+7	Ernte	-	-
+
+#sentence_id: 35
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Chopper
+#example_number: 35
+#text: Der Chopper ist ein Hauwerkzeug.
+1	Der	-	D
+2	Chopper	N	-
+3	ist	-	-
+4	ein	-	-
+5	Hauwerkzeug	-	-
+6	.	-	-
+
+#sentence_id: 445
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Freelancer
+#example_number: 53
+#text: Der Freelancer arbeitet nie im Büro.
+1	Der	-	D
+2	Freelancer	N	-
+3	arbeitet	-	-
+4	nie	-	-
+5	im	-	-
+6	Büro	-	-
+7	.	-	-
+
+#sentence_id: 558
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Paintball
+#example_number: 1
+#text: Zum Glück hat der Paintball niemanden getroffen.
+#translation: Ball
+1	Zum	-	-
+2	Glück	-	-
+3	hat	-	-
+4	der	-	D
+5	Paintball	N	-
+6	niemanden	-	-
+7	getroffen	-	-
+8	.	-	-
+
+#sentence_id: 203
+#category: morphological_mapping
+#subcategory: -ity
+#gender: feminin
+#duden: \
+#noun: Mobility
+#example_number: 50
+#text: Die Mobility der Bürger ist der Stadt wichtig.
+1	Die	-	D
+2	Mobility	N	-
+3	der	-	-
+4	Bürger	-	-
+5	ist	-	-
+6	der	-	-
+7	Stadt	-	-
+8	wichtig	-	-
+9	.	-	-
+
+#sentence_id: 538
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Messie
+#example_number: 1
+#text: Der Messie hat seit einem Jahr nicht geputzt.
+#translation: (Unordentliche) Mensch
+1	Der	-	D
+2	Messie	N	-
+3	hat	-	-
+4	seit	-	-
+5	einem	-	-
+6	Jahr	-	-
+7	nicht	-	-
+8	geputzt	-	-
+9	.	-	-
+
+#sentence_id: 39
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Parser
+#example_number: 39
+#text: Warum läuft der Parser immer noch?
+1	Warum	-	-
+2	läuft	-	-
+3	der	-	D
+4	Parser	N	-
+5	immer	-	-
+6	noch	-	-
+7	?	-	-
+
+#sentence_id: 1050
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Lyrics
+#example_number: 46
+#text: Ich kann die Lyrics auswendig.
+1	Ich	-	-
+2	kann	-	-
+3	die	-	D
+4	Lyrics	N	-
+5	auswendig	-	-
+6	.	-	-
+
+#sentence_id: 747
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Shot
+#example_number: 16
+#text: Der letzte Shot war einer zu viel.
+1	Der	-	D
+2	letzte	-	-
+3	Shot	N	-
+4	war	-	-
+5	einer	-	-
+6	zu	-	-
+7	viel	-	-
+8	.	-	-
+
+#sentence_id: 426
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Developer
+#example_number: 34
+#text: Wieso hat der Developer kein Backup gemacht?
+1	Wieso	-	-
+2	hat	-	-
+3	der	-	D
+4	Developer	N	-
+5	kein	-	-
+6	Backup	-	-
+7	gemacht	-	-
+8	?	-	-
+
+#sentence_id: 133
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Stagediving
+#example_number: 73
+#text: Er hat das Stagediving vorher noch nie ausprobiert.
+1	Er	-	-
+2	hat	-	-
+3	das	-	D
+4	Stagediving	N	-
+5	vorher	-	-
+6	noch	-	-
+7	nie	-	-
+8	ausprobiert	-	-
+9	.	-	-
+
+#sentence_id: 646
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Sitcom
+#example_number: 75
+#text: Die Sitcom hat drei Staffeln.
+#translation: Komödie
+1	Die	-	D
+2	Sitcom	N	-
+3	hat	-	-
+4	drei	-	-
+5	Staffeln	-	-
+6	.	-	-
+
+#sentence_id: 587
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Order
+#example_number: 16
+#text: Die Order ist angekommen.
+#translation: Bestellung
+1	Die	-	D
+2	Order	N	-
+3	ist	-	-
+4	angekommen	-	-
+5	.	-	-
+
+#sentence_id: 766
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Chip
+#example_number: 35
+#text: Der Chip ist so gut wie nichts wert.
+1	Der	-	D
+2	Chip	N	-
+3	ist	-	-
+4	so	-	-
+5	gut	-	-
+6	wie	-	-
+7	nichts	-	-
+8	wert	-	-
+9	.	-	-
+
+#sentence_id: 719
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Go
+#example_number: 68
+#text: Er hat uns das Go gegeben
+#translation: Startsignal
+1	Er	-	-
+2	hat	-	-
+3	uns	-	-
+4	das	-	D
+5	Go	N	-
+6	gegeben	-	-
+7	.	-	-
+
+#sentence_id: 303
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Speakerin
+#example_number: 6
+#text: Die Speakerin hält einen kurzen Vortrag.
+1	Die	-	D
+2	Speakerin	N	-
+3	hält	-	-
+4	einen	-	-
+5	kurzen	-	-
+6	Vortrag	-	-
+7	.	-	-
+
+#sentence_id: 1074
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Screenshots
+#example_number: 70
+#text: Ich habe mir die Screenshots angesehen.
+1	Ich	-	-
+2	habe	-	-
+3	mir	-	-
+4	die	-	D
+5	Screenshots	N	-
+6	angesehen	-	-
+7	.	-	-
+
+#sentence_id: 1006
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Tracks
+#example_number: 2
+#text: Wir haben uns die Tracks im Auto angehört.
+1	Wir	-	-
+2	haben	-	-
+3	uns	-	-
+4	die	-	D
+5	Tracks	N	-
+6	im	-	-
+7	Auto	-	-
+8	angehört	-	-
+9	.	-	-
+
+#sentence_id: 1043
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Nannys
+#example_number: 39
+#text: Die Nannys treffen sich auf dem Spielplatz.
+1	Die	-	D
+2	Nannys	N	-
+3	treffen	-	-
+4	sich	-	-
+5	auf	-	-
+6	dem	-	-
+7	Spielplatz	-	-
+8	.	-	-
+
+#sentence_id: 402
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Boy
+#example_number: 11
+#text: Der Boy hat viele Freunde.
+1	Der	-	D
+2	Boy	N	-
+3	hat	-	-
+4	viele	-	-
+5	Freunde	-	-
+6	.	-	-
+
+#sentence_id: 148
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Sparring
+#example_number: 88
+#text: Das Sparring ist ein effektives Training für Boxer.
+1	Das	-	D
+2	Sparring	N	-
+3	ist	-	-
+4	ein	-	-
+5	effektives	-	-
+6	Training	-	-
+7	für	-	-
+8	Boxer	-	-
+9	.	-	-
+
+#sentence_id: 2
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Influencer
+#example_number: 2
+#text: Der Influencer hat ein Bild veröffentlicht.
+1	Der	-	D
+2	Influencer	N	-
+3	hat	-	-
+4	ein	-	-
+5	Bild	-	-
+6	veröffentlicht	-	-
+7	.	-	-
+
+#sentence_id: 494
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Driver
+#example_number: 1
+#text: Der Driver hat uns vor dem Eingang abgesetzt.
+#translation: Fahrer
+1	Der	-	D
+2	Driver	N	-
+3	hat	-	-
+4	uns	-	-
+5	vor	-	-
+6	dem	-	-
+7	Eingang	-	-
+8	abgesetzt	-	-
+9	.	-	-
+
+#sentence_id: 187
+#category: morphological_mapping
+#subcategory: -ity
+#gender: feminin
+#duden: \
+#noun: Accuracy
+#example_number: 34
+#text: Die Accuracy ist hoch.
+1	Die	-	D
+2	Accuracy	N	-
+3	ist	-	-
+4	hoch	-	-
+5	.	-	-
+
+#sentence_id: 62
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Mobbing
+#example_number: 2
+#text: Das Mobbing an Schulen ist en zunehmendes Problem.
+1	Das	-	D
+2	Mobbing	N	-
+3	an	-	-
+4	Schulen	-	-
+5	ist	-	-
+6	en	-	-
+7	zunehmendes	-	-
+8	Problem	-	-
+9	.	-	-
+
+#sentence_id: 573
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F/N
+#noun: App
+#example_number: 2
+#text: Die App ist neu.
+#translation: Applikation
+1	Die	-	D
+2	App	N	-
+3	ist	-	-
+4	neu	-	-
+5	.	-	-
+
+#sentence_id: 845
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Speed
+#example_number: 24
+#text: Der Speed wurde heruntergesetzt.
+1	Der	-	D
+2	Speed	N	-
+3	wurde	-	-
+4	heruntergesetzt	-	-
+5	.	-	-
+
+#sentence_id: 422
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Showmaster
+#example_number: 30
+#text: Keiner ahnte, dass der Showmaster einfach verschwinden würde.
+1	Keiner	-	-
+2	ahnte	-	-
+3	,	-	-
+4	dass	-	-
+5	der	-	D
+6	Showmaster	N	-
+7	einfach	-	-
+8	verschwinden	-	-
+9	würde	-	-
+10	.	-	-
+
+#sentence_id: 909
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: /
+#noun: Basket
+#example_number: 88
+#text: Wieso wurde der Basket nicht getroffen?
+1	Wieso	-	-
+2	wurde	-	-
+3	der	-	D
+4	Basket	N	-
+5	nicht	-	-
+6	getroffen	-	-
+7	?	-	-
+
+#sentence_id: 235
+#category: morphological_mapping
+#subcategory: -ion
+#gender: feminin
+#duden: F
+#noun: Connection
+#example_number: 31
+#text: Die Connection ist schlecht.
+1	Die	-	D
+2	Connection	N	-
+3	ist	-	-
+4	schlecht	-	-
+5	.	-	-
+
+#sentence_id: 308
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Bloeggerin
+#example_number: 11
+#text: Die Bloggerin hält ihre Abonnenten immer auf dem Laufenden.
+1	Die	-	D
+2	Bloggerin	N	-
+3	hält	-	-
+4	ihre	-	-
+5	Abonnenten	-	-
+6	immer	-	-
+7	auf	-	-
+8	dem	-	-
+9	Laufenden	-	-
+10	.	-	-
+
+#sentence_id: 414
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Day-Trader
+#example_number: 22
+#text: Der Day-Trader hat heute nur Gewinne erzielt.
+1	Der	-	D
+2	Day-Trader	N	-
+3	hat	-	-
+4	heute	-	-
+5	nur	-	-
+6	Gewinne	-	-
+7	erzielt	-	-
+8	.	-	-
+
+#sentence_id: 554
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Tower
+#example_number: 1
+#text: Der Tower hat sich nicht zurückgemeldet.
+#translation: Turm
+1	Der	-	D
+2	Tower	N	-
+3	hat	-	-
+4	sich	-	-
+5	nicht	-	-
+6	zurückgemeldet	-	-
+7	.	-	-
+
+#sentence_id: 831
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Step
+#example_number: 10
+#text: Das wäre der nächste Step.
+1	Das	-	-
+2	wäre	-	-
+3	der	-	D
+4	nächste	-	-
+5	Step	N	-
+6	.	-	-
+
+#sentence_id: 542
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Gigaliner
+#example_number: 1
+#text: Der Gigaliner ist super lang.
+#translation: (Langer) Lastkraftwagen
+1	Der	-	D
+2	Gigaliner	N	-
+3	ist	-	-
+4	super	-	-
+5	lang	-	-
+6	.	-	-
+
+#sentence_id: 651
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: \
+#noun: Pics
+#example_number: 80
+#text: Hast du dir die Pics angesehen?
+#translation: Bilder
+1	Hast	-	-
+2	du	-	-
+3	dir	-	-
+4	die	-	D
+5	Pics	N	-
+6	angesehen	-	-
+7	?	-	-
+
+#sentence_id: 113
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Sharing
+#example_number: 53
+#text: Die Kinder haben das Sharing total verlernt.
+1	Die	-	-
+2	Kinder	-	-
+3	haben	-	-
+4	das	-	D
+5	Sharing	N	-
+6	total	-	-
+7	verlernt	-	-
+8	.	-	-
+
+#sentence_id: 689
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Event
+#example_number: 38
+#text: Das Event ist erst im September.
+#translation: Erlebnis/Fets
+1	Das	-	D
+2	Event	N	-
+3	ist	-	-
+4	erst	-	-
+5	im	-	-
+6	September	-	-
+7	.	-	-
+
+#sentence_id: 517
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Softball
+#example_number: 1
+#text: Der Softball ist weich.
+#translation: Ball
+1	Der	-	D
+2	Softball	N	-
+3	ist	-	-
+4	weich	-	-
+5	.	-	-
+
+#sentence_id: 501
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Tourist
+#example_number: 1
+#text: Mich hat der Tourist genervt.
+#translation: Besuucher
+1	Mich	-	-
+2	hat	-	-
+3	der	-	D
+4	Tourist	N	-
+5	genervt	-	-
+6	.	-	-
+
+#sentence_id: 500
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Receiver
+#example_number: 1
+#text: Wie wurde der Receiver an den Fernseher angeschlossen?
+#translation: Empfänger
+1	Wie	-	-
+2	wurde	-	-
+3	der	-	D
+4	Receiver	N	-
+5	an	-	-
+6	den	-	-
+7	Fernseher	-	-
+8	angeschlossen	-	-
+9	?	-	-
+
+#sentence_id: 1039
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Flipflops
+#example_number: 35
+#text: Hast du die Flipflops am Strand gelassen.
+1	Hast	-	-
+2	du	-	-
+3	die	-	D
+4	Flipflops	N	-
+5	am	-	-
+6	Strand	-	-
+7	gelassen	-	-
+8	.	-	-
+
+#sentence_id: 218
+#category: morphological_mapping
+#subcategory: -ion
+#gender: feminin
+#duden: /
+#noun: Emission
+#example_number: 14
+#text: Die Emission ist immens.
+1	Die	-	D
+2	Emission	N	-
+3	ist	-	-
+4	immens	-	-
+5	.	-	-
+
+#sentence_id: 1068
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Longdrinks
+#example_number: 64
+#text: Die Longdrinks sind nicht sehr preiswert.
+1	Die	-	D
+2	Longdrinks	N	-
+3	sind	-	-
+4	nicht	-	-
+5	sehr	-	-
+6	preiswert	-	-
+7	.	-	-
+
+#sentence_id: 796
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Freak
+#example_number: 65
+#text: Keiner hat sich gewundert, warum der Freak beim Mittagessen immer alleine saß.
+1	Keiner	-	-
+2	hat	-	-
+3	sich	-	-
+4	gewundert	-	-
+5	,	-	-
+6	warum	-	-
+7	der	-	D
+8	Freak	N	-
+9	beim	-	-
+10	Mittagessen	-	-
+11	immer	-	-
+12	alleine	-	-
+13	saß	-	-
+14	.	-	-
+
+#sentence_id: 443
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Manager
+#example_number: 51
+#text: Der Manager hat all seine Mitarbeiter gefeuert.
+1	Der	-	D
+2	Manager	N	-
+3	hat	-	-
+4	all	-	-
+5	seine	-	-
+6	Mitarbeiter	-	-
+7	gefeuert	-	-
+8	.	-	-
+
+#sentence_id: 334
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Recruiterin
+#example_number: 38
+#text: Das meiste Geld verdient die Recruiterin.
+1	Das	-	-
+2	meiste	-	-
+3	Geld	-	-
+4	verdient	-	-
+5	die	-	D
+6	Recruiterin	N	-
+7	.	-	-
+
+#sentence_id: 849
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Target
+#example_number: 28
+#text: Der Target der Behandelung war klar.
+1	Der	-	D
+2	Target	N	-
+3	der	-	-
+4	Behandelung	-	-
+5	war	-	-
+6	klar	-	-
+7	.	-	-
+
+#sentence_id: 418
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Punker
+#example_number: 26
+#text: Der Punker trägt eine Lederjacke.
+1	Der	-	D
+2	Punker	N	-
+3	trägt	-	-
+4	eine	-	-
+5	Lederjacke	-	-
+6	.	-	-
+
+#sentence_id: 335
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: M/F
+#noun: Consultantin
+#example_number: 39
+#text: Die Consultant hat Verbesserungsvorschläge.
+1	Die	-	D
+2	Consultant	N	-
+3	hat	-	-
+4	Verbesserungsvorschläge	-	-
+5	.	-	-
+
+#sentence_id: 188
+#category: morphological_mapping
+#subcategory: -ity
+#gender: feminin
+#duden: \
+#noun: Anxiety
+#example_number: 35
+#text: Ich habe die Anxiety fast überwunden.
+1	Ich	-	-
+2	habe	-	-
+3	die	-	D
+4	Anxiety	N	-
+5	fast	-	-
+6	überwunden	-	-
+7	.	-	-
+
+#sentence_id: 97
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Proofing
+#example_number: 37
+#text: Das Proofing hat uns geholfen Fehler in der Datei zu finden.
+1	Das	-	D
+2	Proofing	N	-
+3	hat	-	-
+4	uns	-	-
+5	geholfen	-	-
+6	Fehler	-	-
+7	in	-	-
+8	der	-	-
+9	Datei	-	-
+10	zu	-	-
+11	finden	-	-
+12	.	-	-
+
+#sentence_id: 811
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Rush
+#example_number: 80
+#text: Der Rush war unglaublich.
+1	Der	-	D
+2	Rush	N	-
+3	war	-	-
+4	unglaublich	-	-
+5	.	-	-
+
+#sentence_id: 216
+#category: morphological_mapping
+#subcategory: -ion
+#gender: feminin
+#duden: /
+#noun: Tradition
+#example_number: 12
+#text: Wir haben die Tradition noch nicht einmal ausgesetzt.
+1	Wir	-	-
+2	haben	-	-
+3	die	-	D
+4	Tradition	N	-
+5	noch	-	-
+6	nicht	-	-
+7	einmal	-	-
+8	ausgesetzt	-	-
+9	.	-	-
+
+#sentence_id: 223
+#category: morphological_mapping
+#subcategory: -ion
+#gender: feminin
+#duden: /
+#noun: Option
+#example_number: 19
+#text: Ich hab mir die Option gestern gekauft.
+1	Ich	-	-
+2	hab	-	-
+3	mir	-	-
+4	die	-	D
+5	Option	N	-
+6	gestern	-	-
+7	gekauft	-	-
+8	.	-	-
+
+#sentence_id: 452
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Cowboy
+#example_number: 60
+#text: Der Cowboy hat sein eigenes Pferd.
+1	Der	-	D
+2	Cowboy	N	-
+3	hat	-	-
+4	sein	-	-
+5	eigenes	-	-
+6	Pferd	-	-
+7	.	-	-
+
+#sentence_id: 684
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Pattern
+#example_number: 33
+#text: Sie hat sich das schönste Pattern für ihre Kissen ausgesucht.
+#translation: Muster
+1	Sie	-	-
+2	hat	-	-
+3	sich	-	-
+4	das	-	D
+5	schönste	-	-
+6	Pattern	N	-
+7	für	-	-
+8	ihre	-	-
+9	Kissen	-	-
+10	ausgesucht	-	-
+11	.	-	-
+
+#sentence_id: 529
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Minijob
+#example_number: 1
+#text: Der neue Minijob macht ihr Spaß.
+#translation: Beruf
+1	Der	-	D
+2	neue	-	-
+3	Minijob	N	-
+4	macht	-	-
+5	ihr	-	-
+6	Spaß	-	-
+7	.	-	-
+
+#sentence_id: 242
+#category: morphological_mapping
+#subcategory: -ion
+#gender: feminin
+#duden: F
+#noun: Fiction
+#example_number: 38
+#text: Die Fiction ist mein Lieblingsgenre.
+1	Die	-	D
+2	Fiction	N	-
+3	ist	-	-
+4	mein	-	-
+5	Lieblingsgenre	-	-
+6	.	-	-
+
+#sentence_id: 1027
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Badges
+#example_number: 23
+#text: Wir haben die Badges an unseren T-Shirts befestigt.
+1	Wir	-	-
+2	haben	-	-
+3	die	-	D
+4	Badges	N	-
+5	an	-	-
+6	unseren	-	-
+7	T-Shirts	-	-
+8	befestigt	-	-
+9	.	-	-
+
+#sentence_id: 721
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Cab
+#example_number: 70
+#text: Das Cab wartet unten
+#translation: Auto/Taxi
+1	Das	-	D
+2	Cab	N	-
+3	wartet	-	-
+4	unten	-	-
+5	.	-	-
+
+#sentence_id: 460
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Presenter
+#example_number: 68
+#text: Der Presenter hat die Ware total angepriesen.
+1	Der	-	D
+2	Presenter	N	-
+3	hat	-	-
+4	die	-	-
+5	Ware	-	-
+6	total	-	-
+7	angepriesen	-	-
+8	.	-	-
+
+#sentence_id: 760
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Fix
+#example_number: 29
+#text: Der Fix war einfach.
+1	Der	-	D
+2	Fix	N	-
+3	war	-	-
+4	einfach	-	-
+5	.	-	-
+
+#sentence_id: 410
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Hacker
+#example_number: 18
+#text: Der Hacker hat ein Schlupfloch gefunden.
+1	Der	-	D
+2	Hacker	N	-
+3	hat	-	-
+4	ein	-	-
+5	Schlupfloch	-	-
+6	gefunden	-	-
+7	.	-	-
+
+#sentence_id: 38
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Monster
+#example_number: 38
+#text: Das Monster hat sich unter dem Bett versteckt.
+1	Das	-	D
+2	Monster	N	-
+3	hat	-	-
+4	sich	-	-
+5	unter	-	-
+6	dem	-	-
+7	Bett	-	-
+8	versteckt	-	-
+9	.	-	-
+
+#sentence_id: 1009
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Whiskeys
+#example_number: 5
+#text: Wir haben die Whiskeys an der Bar bestellt.
+1	Wir	-	-
+2	haben	-	-
+3	die	-	D
+4	Whiskeys	N	-
+5	an	-	-
+6	der	-	-
+7	Bar	-	-
+8	bestellt	-	-
+9	.	-	-
+
+#sentence_id: 793
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Flush
+#example_number: 62
+#text: Im Poker ist der Flush eine starke Hand.
+1	Im	-	-
+2	Poker	-	-
+3	ist	-	-
+4	der	-	D
+5	Flush	N	-
+6	eine	-	-
+7	starke	-	-
+8	Hand	-	-
+9	.	-	-
+
+#sentence_id: 1045
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Highs
+#example_number: 41
+#text: Die Highs haben sich unglaublich angefühlt.
+1	Die	-	D
+2	Highs	N	-
+3	haben	-	-
+4	sich	-	-
+5	unglaublich	-	-
+6	angefühlt	-	-
+7	.	-	-
+
+#sentence_id: 92
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Shadowing
+#example_number: 32
+#text: Das Shadowing ist eine sprachwissenschaftliche Methode.
+1	Das	-	D
+2	Shadowing	N	-
+3	ist	-	-
+4	eine	-	-
+5	sprachwissenschaftliche	-	-
+6	Methode	-	-
+7	.	-	-
+
+#sentence_id: 1061
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Nuggets
+#example_number: 57
+#text: Die Nuggets sind von McDonalds.
+1	Die	-	D
+2	Nuggets	N	-
+3	sind	-	-
+4	von	-	-
+5	McDonalds	-	-
+6	.	-	-
+
+#sentence_id: 370
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Cheerleaderin
+#example_number: 74
+#text: Nach dem Training wurde die Cheerleaderin gelobt.
+1	Nach	-	-
+2	dem	-	-
+3	Training	-	-
+4	wurde	-	-
+5	die	-	D
+6	Cheerleaderin	N	-
+7	gelobt	-	-
+8	.	-	-
+
+#sentence_id: 601
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F/M/N
+#noun: Release
+#example_number: 30
+#text: Die Release der neuen App war gestern.
+#translation: Veröffentlichung
+1	Die	-	D
+2	Release	N	-
+3	der	-	-
+4	neuen	-	-
+5	App	-	-
+6	war	-	-
+7	gestern	-	-
+8	.	-	-
+
+#sentence_id: 877
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Drift
+#example_number: 56
+#text: Der Drift sah sehr gefährlich aus.
+1	Der	-	D
+2	Drift	N	-
+3	sah	-	-
+4	sehr	-	-
+5	gefährlich	-	-
+6	aus	-	-
+7	.	-	-
+
+#sentence_id: 560
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Beach
+#example_number: 1
+#text: Der Beach war total überfüllt.
+#translation: Strand
+1	Der	-	D
+2	Beach	N	-
+3	war	-	-
+4	total	-	-
+5	überfüllt	-	-
+6	.	-	-
+
+#sentence_id: 678
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Handy
+#example_number: 27
+#text: Meine Lehrerin hat mir das Handy weggenommen
+#translation: Telefon
+1	Meine	-	-
+2	Lehrerin	-	-
+3	hat	-	-
+4	mir	-	-
+5	das	-	D
+6	Handy	N	-
+7	weggenommen	-	-
+8	.	-	-
+
+#sentence_id: 226
+#category: morphological_mapping
+#subcategory: -ion
+#gender: feminin
+#duden: /
+#noun: Education
+#example_number: 22
+#text: Wir nehmen die Education unserer Kinder sehr ernst.
+1	Wir	-	-
+2	nehmen	-	-
+3	die	-	D
+4	Education	N	-
+5	unserer	-	-
+6	Kinder	-	-
+7	sehr	-	-
+8	ernst	-	-
+9	.	-	-
+
+#sentence_id: 880
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Exit
+#example_number: 59
+#text: Der Exit ist da vorne links.
+1	Der	-	D
+2	Exit	N	-
+3	ist	-	-
+4	da	-	-
+5	vorne	-	-
+6	links	-	-
+7	.	-	-
+
+#sentence_id: 576
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F/M/N
+#noun: Brand
+#example_number: 5
+#text: Die Brand hat ein neues Produkt vorgestellt.
+#translation: Marke
+1	Die	-	D
+2	Brand	N	-
+3	hat	-	-
+4	ein	-	-
+5	neues	-	-
+6	Produkt	-	-
+7	vorgestellt	-	-
+8	.	-	-
+
+#sentence_id: 222
+#category: morphological_mapping
+#subcategory: -ion
+#gender: feminin
+#duden: /
+#noun: Instruction
+#example_number: 18
+#text: Ich habe dir die Instruction doch eben vorgelesen.
+1	Ich	-	-
+2	habe	-	-
+3	dir	-	-
+4	die	-	D
+5	Instruction	N	-
+6	doch	-	-
+7	eben	-	-
+8	vorgelesen	-	-
+9	.	-	-
+
+#sentence_id: 786
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Plot
+#example_number: 55
+#text: Alle fanden, dass der Plot Verbesserungsbedarf hatte.
+1	Alle	-	-
+2	fanden	-	-
+3	,	-	-
+4	dass	-	-
+5	der	-	D
+6	Plot	N	-
+7	Verbesserungsbedarf	-	-
+8	hatte	-	-
+9	.	-	-
+
+#sentence_id: 911
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: /
+#noun: Sidekick
+#example_number: 90
+#text: Der Sidekick hat ihm bei seiner Mission geholfen.
+1	Der	-	D
+2	Sidekick	N	-
+3	hat	-	-
+4	ihm	-	-
+5	bei	-	-
+6	seiner	-	-
+7	Mission	-	-
+8	geholfen	-	-
+9	.	-	-
+
+#sentence_id: 722
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N/M
+#noun: Bobbycar
+#example_number: 71
+#text: Das Bobbycar steht im Garten.
+#translation: (Rutsch)auto
+1	Das	-	D
+2	Bobbycar	N	-
+3	steht	-	-
+4	im	-	-
+5	Garten	-	-
+6	.	-	-
+
+#sentence_id: 847
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Hack
+#example_number: 26
+#text: Der Hack war total einfach umzusetzen.
+1	Der	-	D
+2	Hack	N	-
+3	war	-	-
+4	total	-	-
+5	einfach	-	-
+6	umzusetzen	-	-
+7	.	-	-
+
+#sentence_id: 748
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Post
+#example_number: 17
+#text: Der Post hat viele Likes.
+1	Der	-	D
+2	Post	N	-
+3	hat	-	-
+4	viele	-	-
+5	Likes	-	-
+6	.	-	-
+
+#sentence_id: 824
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Clip
+#example_number: 3
+#text: Warum liegt der Clip noch auf meinem Tisch?
+1	Warum	-	-
+2	liegt	-	-
+3	der	-	D
+4	Clip	N	-
+5	noch	-	-
+6	auf	-	-
+7	meinem	-	-
+8	Tisch	-	-
+9	?	-	-
+
+#sentence_id: 53
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Soaker
+#example_number: 53
+#text: Dem Jungen wurde der Soaker weggenommen.
+1	Dem	-	-
+2	Jungen	-	-
+3	wurde	-	-
+4	der	-	D
+5	Soaker	N	-
+6	weggenommen	-	-
+7	.	-	-
+
+#sentence_id: 799
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Jet
+#example_number: 68
+#text: Gestern stand der Jet noch in Berlin.
+1	Gestern	-	-
+2	stand	-	-
+3	der	-	D
+4	Jet	N	-
+5	noch	-	-
+6	in	-	-
+7	Berlin	-	-
+8	.	-	-
+
+#sentence_id: 876
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Doughnut
+#example_number: 55
+#text: Der Doughnut ist viel zu süß.
+1	Der	-	D
+2	Doughnut	N	-
+3	ist	-	-
+4	viel	-	-
+5	zu	-	-
+6	süß	-	-
+7	.	-	-
+
+#sentence_id: 490
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Scanner
+#example_number: 1
+#text: Der Scanner steht in der Ecke des Büros.
+#translation: Bildabtaster
+1	Der	-	D
+2	Scanner	N	-
+3	steht	-	-
+4	in	-	-
+5	der	-	-
+6	Ecke	-	-
+7	des	-	-
+8	Büros	-	-
+9	.	-	-
+
+#sentence_id: 234
+#category: morphological_mapping
+#subcategory: -ion
+#gender: feminin
+#duden: F
+#noun: Implementation
+#example_number: 30
+#text: Wir haben die Implementation noch nicht ausgeführt.
+1	Wir	-	-
+2	haben	-	-
+3	die	-	D
+4	Implementation	N	-
+5	noch	-	-
+6	nicht	-	-
+7	ausgeführt	-	-
+8	.	-	-
+
+#sentence_id: 525
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Hippie
+#example_number: 1
+#text: Der Hippie trug ein buntes Outfit.
+#translation: Junegr Mensch
+1	Der	-	D
+2	Hippie	N	-
+3	trug	-	-
+4	ein	-	-
+5	buntes	-	-
+6	Outfit	-	-
+7	.	-	-
+
+#sentence_id: 681
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Dinner
+#example_number: 30
+#text: Das Dinner lief formidable.
+#translation: Abendessen
+1	Das	-	D
+2	Dinner	N	-
+3	lief	-	-
+4	formidable	-	-
+5	.	-	-
+
+#sentence_id: 863
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Colt
+#example_number: 42
+#text: Der Colt ist ein Gewehr.
+1	Der	-	D
+2	Colt	N	-
+3	ist	-	-
+4	ein	-	-
+5	Gewehr	-	-
+6	.	-	-
+
+#sentence_id: 119
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Swapping
+#example_number: 59
+#text: Das Swapping von Snacks passiert meistens in der Frühstückspause.
+1	Das	-	D
+2	Swapping	N	-
+3	von	-	-
+4	Snacks	-	-
+5	passiert	-	-
+6	meisten	-	-
+7	in	-	-
+8	der	-	-
+9	Frühstückspause	-	-
+10	.	-	-
+
+#sentence_id: 829
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Twist
+#example_number: 8
+#text: Der Twist ist ein wirklich toller Tanz.
+1	Der	-	D
+2	Twist	N	-
+3	ist	-	-
+4	ein	-	-
+5	wirklich	-	-
+6	toller	-	-
+7	Tanz	-	-
+8	.	-	-
+
+#sentence_id: 344
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Organizerin
+#example_number: 48
+#text: Die Organizerin hat sich um alle Termine gekümmert.
+1	Die	-	D
+2	Organizerin	N	-
+3	hat	-	-
+4	sich	-	-
+5	um	-	-
+6	alle	-	-
+7	Termine	-	-
+8	gekümmert	-	-
+9	.	-	-
+
+#sentence_id: 128
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Debugging
+#example_number: 68
+#text: Wir wissen beide, dass das Debugging nicht immer einfach ist.
+1	Wir	-	-
+2	wissen	-	-
+3	beide	-	-
+4	,	-	-
+5	dass	-	-
+6	das	-	D
+7	Debugging	N	-
+8	nicht	-	-
+9	immer	-	-
+10	einfach	-	-
+11	ist	-	-
+12	.	-	-
+
+#sentence_id: 345
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Marketerin
+#example_number: 49
+#text: Keiner hat mir gesagt, dass die Marketerin nichts drauf hat.
+1	Keiner	-	-
+2	hat	-	-
+3	mir	-	-
+4	gesagt,	-	-
+5	dass	-	-
+6	die	-	D
+7	Marketerin	N	-
+8	nichts	-	-
+9	drauf	-	-
+10	hat	-	-
+11	.	-	-
+
+#sentence_id: 482
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Hipster
+#example_number: 90
+#text: Der Hipester hat eine bunte Hose an.
+1	Der	-	D
+2	Hipester	N	-
+3	hat	-	-
+4	eine	-	-
+5	bunte	-	-
+6	Hose	-	-
+7	an	-	-
+8	.	-	-
+
+#sentence_id: 682
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Shoppingcenter
+#example_number: 31
+#text: Das Shoppingcenter hat bis 22:00 Uhr geöffnet.
+#translation: Einkaufszentrum
+1	Das	-	D
+2	Shoppingcenter	N	-
+3	hat	-	-
+4	bis	-	-
+5	22:00 	-	-
+6	Uhr	-	-
+7	geöffnet	-	-
+8	.	-	-
+
+#sentence_id: 875
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Dink
+#example_number: 54
+#text: Der Dink hat keine Kinder.
+1	Der	-	D
+2	Dink	N	-
+3	hat	-	-
+4	keine	-	-
+5	Kinder	-	-
+6	.	-	-
+
+#sentence_id: 292
+#category: morphological_mapping
+#subcategory: -ness
+#gender: feminin
+#duden: \
+#noun: Helpfulness
+#example_number: 35
+#text: Die Helpfulness des Supports ist beschränkt.
+1	Die	-	D
+2	Helpfulness	N	-
+3	des	-	-
+4	Supports	-	-
+5	ist	-	-
+6	beschränkt	-	-
+7	.	-	-
+
+#sentence_id: 77
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Consulting
+#example_number: 17
+#text: Bei Problemen hilft oft das Consulting weiter.
+1	Bei	-	-
+2	Problemen	-	-
+3	hilft	-	-
+4	oft	-	-
+5	das	-	D
+6	Consulting	N	-
+7	weiter	-	-
+8	.	-	-
+
+#sentence_id: 28
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Hunter
+#example_number: 28
+#text: Der Hunter ist groß.
+1	Der	-	D
+2	Hunter	N	-
+3	ist	-	-
+4	groß	-	-
+5	.	-	-
+
+#sentence_id: 387
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Princess
+#example_number: 91
+#text: Die Princess hatte ein Kleid an.
+1	Die	-	D
+2	Princess	N	-
+3	hatte	-	-
+4	ein	-	-
+5	Kleid	-	-
+6	an	-	-
+7	.	-	-
+
+#sentence_id: 493
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Job
+#example_number: 1
+#text: Mir wurde der Job gestern angeboten.
+#translation: Beruf
+1	Mir	-	-
+2	wurde	-	-
+3	der	-	D
+4	Job	N	-
+5	gestern	-	-
+6	angeboten	-	-
+7	.	-	-
+
+#sentence_id: 294
+#category: morphological_mapping
+#subcategory: -ness
+#gender: feminin
+#duden: \
+#noun: Roughness
+#example_number: 37
+#text: Die Roughness der Oberfläche fühlt sich irritierend an.
+1	Die	-	D
+2	Roughness	N	-
+3	der	-	-
+4	Oberfläche	-	-
+5	fühlt	-	-
+6	sich	-	-
+7	irritierend	-	-
+8	an	-	-
+9	.	-	-
+
+#sentence_id: 476
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Tipper
+#example_number: 84
+#text: Der Tipper hat die Sportwette verloren.
+1	Der	-	D
+2	Tipper	N	-
+3	hat	-	-
+4	die	-	-
+5	Sportwette	-	-
+6	verloren	-	-
+7	.	-	-
+
+#sentence_id: 366
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Walkerin
+#example_number: 70
+#text: Die Walkerin war schneller als der Schwimmer.
+1	Die	-	D
+2	Walkerin	N	-
+3	war	-	-
+4	schneller	-	-
+5	als	-	-
+6	der	-	-
+7	Schwimmer	-	-
+8	.	-	-
+
+#sentence_id: 388
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: \
+#noun: Supporterin
+#example_number: 92
+#text: Die Supporterin hat alle unterstützt.
+1	Die	-	D
+2	Supporterin	N	-
+3	hat	-	-
+4	alle	-	-
+5	unterstützt	-	-
+6	.	-	-
+
+#sentence_id: 743
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Chat
+#example_number: 12
+#text: Der Chat ist lang.
+1	Der	-	D
+2	Chat	N	-
+3	ist	-	-
+4	lang	-	-
+5	.	-	-
+
+#sentence_id: 46
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Reminder
+#example_number: 46
+#text: Der Reminder hat mich daran erinnert.
+1	Der	-	D
+2	Reminder	N	-
+3	hat	-	-
+4	mich	-	-
+5	daran	-	-
+6	erinnert	-	-
+7	.	-	-
+
+#sentence_id: 379
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Nanny
+#example_number: 83
+#text: Jeden Nachmittag holt die Nanny die Kinder von der Schule ab.
+1	Jeden	-	-
+2	Nachmittag	-	-
+3	holt	-	-
+4	die	-	D
+5	Nanny	N	-
+6	die	-	-
+7	Kinder	-	-
+8	von	-	-
+9	der	-	-
+10	Schule	-	-
+11	ab	-	-
+12	.	-	-
+
+#sentence_id: 834
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Memorystick
+#example_number: 13
+#text: Der Memorystick passt nicht in den USB-C Anschluss.
+1	Der	-	D
+2	Memorystick	N	-
+3	passt	-	-
+4	nicht	-	-
+5	in	-	-
+6	den	-	-
+7	USB-C	-	-
+8	Anschluss	-	-
+9	.	-	-
+
+#sentence_id: 440
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Drummer
+#example_number: 48
+#text: Gestern konnte der Drummer nicht zur Probe kommen.
+1	Gestern	-	-
+2	konnte	-	-
+3	der	-	D
+4	Drummer	N	-
+5	nicht	-	-
+6	zur	-	-
+7	Probe	-	-
+8	kommen	-	-
+9	.	-	-
+
+#sentence_id: 193
+#category: morphological_mapping
+#subcategory: -ity
+#gender: feminin
+#duden: \
+#noun: Humidity
+#example_number: 40
+#text: Die Humidity ist heute ziemlich hoch.
+1	Die	-	D
+2	Humidity	N	-
+3	ist	-	-
+4	heute	-	-
+5	ziemlich	-	-
+6	hoch	-	-
+7	.	-	-
+
+#sentence_id: 571
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Tea
+#example_number: 1
+#text: Das ist der Tea.
+#translation: Tee/Gossip
+1	Das	-	-
+2	ist	-	-
+3	der	-	D
+4	Tea	N	-
+5	.	-	-
+
+#sentence_id: 299
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Lady
+#example_number: 2
+#text: Die Lady hat viel Gepäck.
+1	Die	-	D
+2	Lady	N	-
+3	hat	-	-
+4	viel	-	-
+5	Gepäck	-	-
+6	.	-	-
+
+#sentence_id: 100
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Doping
+#example_number: 40
+#text: Jeder weiß, dass das Doping bei den Olympischen Spielen verboten ist.
+1	Jeder	-	-
+2	weiß	-	-
+3	,	-	-
+4	dass	-	-
+5	das	-	D
+6	Doping	N	-
+7	bei	-	-
+8	den	-	-
+9	Olympischen	-	-
+10	Spielen	-	-
+11	verboten	-	-
+12	ist	-	-
+13	.	-	-
+
+#sentence_id: 1024
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Assets
+#example_number: 20
+#text: Wir haben die Assets gezählt.
+1	Wir	-	-
+2	haben	-	-
+3	die	-	D
+4	Assets	N	-
+5	gezählt	-	-
+6	.	-	-
+
+#sentence_id: 828
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Trip
+#example_number: 7
+#text: Mir hat der Trip richtig gut gefallen.
+1	Mir	-	-
+2	hat	-	-
+3	der	-	D
+4	Trip	N	-
+5	richtig	-	-
+6	gut	-	-
+7	gefallen	-	-
+8	.	-	-
+
+#sentence_id: 768
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Clown
+#example_number: 37
+#text: Keiner wusste, wohin der Clown verschwunden war.
+1	Keiner	-	-
+2	wusste	-	-
+3	,	-	-
+4	wohin	-	-
+5	der	-	D
+6	Clown	N	-
+7	verschwunden	-	-
+8	war	-	-
+
+#sentence_id: 205
+#category: morphological_mapping
+#subcategory: -ion
+#gender: feminin
+#duden: F
+#noun: Fashion
+#example_number: 1
+#text: Die Fashion ist neu.
+1	Die	-	D
+2	Fashion	N	-
+3	ist	-	-
+4	neu	-	-
+5	.	-	-
+
+#sentence_id: 110
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Scouting
+#example_number: 50
+#text: Das Scouting heute war ziemlich erfolgreich.
+1	Das	-	D
+2	Scouting	N	-
+3	heute	-	-
+4	war	-	-
+5	ziemlich	-	-
+6	erfolgreich	-	-
+7	.	-	-
+
+#sentence_id: 357
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Fighterin
+#example_number: 61
+#text: Die Fighterin hat den Kampf gewonnen.
+1	Die	-	D
+2	Fighterin	N	-
+3	hat	-	-
+4	den	-	-
+5	Kampf	-	-
+6	gewonnen	-	-
+7	.	-	-
+
+#sentence_id: 1007
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Cocktails
+#example_number: 3
+#text: Die Cocktails sind kalt.
+1	Die	-	D
+2	Cocktails	N	-
+3	sind	-	-
+4	kalt	-	-
+5	.	-	-
+
+#sentence_id: 287
+#category: morphological_mapping
+#subcategory: -ness
+#gender: feminin
+#duden: \
+#noun: Sickness
+#example_number: 30
+#text: Die Sickness ist nicht ansteckend.
+1	Die	-	D
+2	Sickness	N	-
+3	ist	-	-
+4	nicht	-	-
+5	ansteckend	-	-
+6	.	-	-
+
+#sentence_id: 368
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Skaterin
+#example_number: 72
+#text: Die Skaterin zeigt, was sie kann.
+1	Die	-	D
+2	Skaterin	N	-
+3	zeigt,	-	-
+4	was	-	-
+5	sie	-	-
+6	kann	-	-
+7	.	-	-
+
+#sentence_id: 657
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Network
+#example_number: 6
+#text: Das Network wurde abgeschaltet.
+#translation: Netzwerk
+1	Das	-	D
+2	Network	N	-
+3	wurde	-	-
+4	abgeschaltet	-	-
+5	.	-	-
+
+#sentence_id: 61
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Training
+#example_number: 1
+#text: Das Training war kurz.
+1	Das	-	D
+2	Training	N	-
+3	war	-	-
+4	kurz	-	-
+5	.	-	-
+
+#sentence_id: 430
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Recruiter
+#example_number: 38
+#text: Das meiste Geld verdient der Recruiter.
+1	Das	-	-
+2	meiste	-	-
+3	Geld	-	-
+4	verdient	-	-
+5	der	-	D
+6	Recruiter	N	-
+7	.	-	-
+
+#sentence_id: 237
+#category: morphological_mapping
+#subcategory: -ion
+#gender: feminin
+#duden: F
+#noun: Application
+#example_number: 33
+#text: Die Application funktioniert gut.
+1	Die	-	D
+2	Application	N	-
+3	funktioniert	-	-
+4	gut	-	-
+5	.	-	-
+
+#sentence_id: 321
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Jobberin
+#example_number: 24
+#text: Die Jobberin arbeitet nur zwei Stunden pro Tag.
+1	Die	-	D
+2	Jobberin	N	-
+3	arbeitet	-	-
+4	nur	-	-
+5	zwei	-	-
+6	Stunden	-	-
+7	pro	-	-
+8	Tag	-	-
+9	.	-	-
+
+#sentence_id: 486
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Supporter
+#example_number: 94
+#text: Der Supporter hat alle unterstützt.
+1	Der	-	D
+2	Supporter	N	-
+3	hat	-	-
+4	alle	-	-
+5	unterstützt	-	-
+6	.	-	-
+
+#sentence_id: 245
+#category: morphological_mapping
+#subcategory: -ion
+#gender: feminin
+#duden: /
+#noun: Reaction
+#example_number: 41
+#text: Die Reaction war nicht gut.
+1	Die	-	D
+2	Reaction	N	-
+3	war	-	-
+4	nicht	-	-
+5	gut	-	-
+6	.	-	-
+
+#sentence_id: 1057
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Smarties
+#example_number: 53
+#text: Die kleinen Smarties schmecken am besten.
+1	Die	-	D
+2	Smarties	N	-
+3	schmecken	-	-
+4	am	-	-
+5	besten	-	-
+6	.	-	-
+
+#sentence_id: 580
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Message
+#example_number: 9
+#text: Hast du die Message immer noch nicht bekommen?
+#translation: Nachricht
+1	Hast	-	-
+2	du	-	-
+3	die	-	D
+4	Message	N	-
+5	immer	-	-
+6	noch	-	-
+7	nicht	-	-
+8	bekommen	-	-
+9	?	-	-
+
+#sentence_id: 57
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Tanker
+#example_number: 57
+#text: Der Tanker ist von der Bahn abgekommen.
+1	Der	-	D
+2	Tanker	N	-
+3	ist	-	-
+4	von	-	-
+5	der	-	-
+6	Bahn	-	-
+7	abgekommen	-	-
+8	.	-	-
+
+#sentence_id: 725
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Copyright
+#example_number: 74
+#text: Ich habe das Copyright.
+#translation: Recht
+1	Ich	-	-
+2	habe	-	-
+3	das	-	D
+4	Copyright	N	-
+5	.	-	-
+
+#sentence_id: 212
+#category: morphological_mapping
+#subcategory: -ion
+#gender: feminin
+#duden: /
+#noun: Explosion
+#example_number: 8
+#text: Die Explosion war in echt viel größer, als es auf dem Foto aussieht.
+1	Die	-	D
+2	Explosion	N	-
+3	war	-	-
+4	in	-	-
+5	echt	-	-
+6	viel	-	-
+7	größer	-	-
+8	,	-	-
+9	als	-	-
+10	es	-	-
+11	auf	-	-
+12	dem	-	-
+13	Foto	-	-
+14	aussieht	-	-
+15	.	-	-
+
+#sentence_id: 699
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Pidgin
+#example_number: 48
+#text: Das Pidgin hat gestern erst geöffnet.
+#translation: Geschäft
+1	Das	-	D
+2	Pidgin	N	-
+3	hat	-	-
+4	gestern	-	-
+5	erst	-	-
+6	geöffnet	-	-
+7	.	-	-
+
+#sentence_id: 814
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Silk
+#example_number: 83
+#text: Der Silk ist super weich.
+1	Der	-	D
+2	Silk	N	-
+3	ist	-	-
+4	super	-	-
+5	weich	-	-
+6	.	-	-
+
+#sentence_id: 196
+#category: morphological_mapping
+#subcategory: -ity
+#gender: feminin
+#duden: \
+#noun: Quality
+#example_number: 43
+#text: Die Quality ist echt nicht gut.
+1	Die	-	D
+2	Quality	N	-
+3	ist	-	-
+4	echt	-	-
+5	nicht	-	-
+6	gut	-	-
+7	.	-	-
+
+#sentence_id: 498
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Transmitter
+#example_number: 1
+#text: Die Nervenimpulse hat der Transmitter weitergegeben.
+#translation: Übermittler
+1	Die	-	-
+2	Nervenimpulse	-	-
+3	hat	-	-
+4	der	-	D
+5	Transmitter	N	-
+6	weitergegeben	-	-
+7	.	-	-
+
+#sentence_id: 1008
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Hackathons
+#example_number: 4
+#text: Die Hackathons machen mir Spaß.
+1	Die	-	D
+2	Hackathons	N	-
+3	machen	-	-
+4	mir	-	-
+5	Spaß	-	-
+6	.	-	-
+
+#sentence_id: 709
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Weekend
+#example_number: 58
+#text: Das Weekend war schön.
+#translation: Wochenende
+1	Das	-	D
+2	Weekend	N	-
+3	war	-	-
+4	schön	-	-
+5	.	-	-
+
+#sentence_id: 638
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Power
+#example_number: 67
+#text: Die Power, mit der sie das macht, ist unglaublich.
+#translation: Kraft
+1	Die	-	D
+2	Power	N	-
+3	,	-	-
+4	mit	-	-
+5	der	-	-
+6	sie	-	-
+7	das	-	-
+8	macht,	-	-
+9	ist	-	-
+10	unglaublich	-	-
+11	.	-	-
+
+#sentence_id: 572
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Website
+#example_number: 1
+#text: Die Website lädt nicht.
+#translation: Seite
+1	Die	-	D
+2	Website	N	-
+3	lädt	-	-
+4	nicht	-	-
+5	.	-	-
+
+#sentence_id: 528
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Start
+#example_number: 1
+#text: Der Start wird durch eine schwenkende Fahne signalisiert.
+#translation: Beginn
+1	Der	-	D
+2	Start	N	-
+3	wird	-	-
+4	durch	-	-
+5	eine	-	-
+6	schwenkende	-	-
+7	Fahne	-	-
+8	signalisiert	-	-
+9	.	-	-
+
+#sentence_id: 456
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Goalkeeper
+#example_number: 64
+#text: Manuel Neuer war der Goalkeeper der Nationalmannschaft.
+1	Manuel	-	-
+2	Neuer	-	-
+3	war	-	-
+4	der	-	D
+5	Goalkeeper	N	-
+6	der	-	-
+7	Nationalmannschaft	-	-
+8	.	-	-
+
+#sentence_id: 779
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Snob
+#example_number: 48
+#text: Der Snob ist total eingebildet.
+1	Der	-	D
+2	Snob	N	-
+3	ist	-	-
+4	total	-	-
+5	eingebildet	-	-
+6	.	-	-
+
+#sentence_id: 1080
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Treatments
+#example_number: 76
+#text: Die Treatments sind ausgebucht.
+1	Die	-	D
+2	Treatments	N	-
+3	sind	-	-
+4	ausgebucht	-	-
+5	.	-	-
+
+#sentence_id: 137
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Banking
+#example_number: 77
+#text: Das Banking kann man auch am Computer machen.
+1	Das	-	D
+2	Banking	N	-
+3	kann	-	-
+4	man	-	-
+5	auch	-	-
+6	am	-	-
+7	Computer	-	-
+8	machen	-	-
+9	.	-	-
+
+#sentence_id: 674
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Toast
+#example_number: 23
+#text: Das Toast ist verschimmelt.
+#translation: Weißbrot
+1	Das	-	D
+2	Toast	N	-
+3	ist	-	-
+4	verschimmelt	-	-
+5	.	-	-
+
+#sentence_id: 611
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Jeans
+#example_number: 40
+#text: Die Jeans passt perfekt.
+#translation: Hose
+1	Die	-	D
+2	Jeans	N	-
+3	passt	-	-
+4	perfekt	-	-
+5	.	-	-
+
+#sentence_id: 264
+#category: morphological_mapping
+#subcategory: -ness
+#gender: feminin
+#duden: /
+#noun: Consciousness
+#example_number: 7
+#text: Die Consciousness ist nahezu nicht vorhanden.
+1	Die	-	D
+2	Consciousness	N	-
+3	ist	-	-
+4	nahezu	-	-
+5	nicht	-	-
+6	vorhanden	-	-
+7	.	-	-
+
+#sentence_id: 1011
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Groupies
+#example_number: 7
+#text: Die Groupies stehen vor der Bühne.
+1	Die	-	D
+2	Groupies	N	-
+3	stehen	-	-
+4	vor	-	-
+5	der	-	-
+6	Bühne	-	-
+7	.	-	-
+
+#sentence_id: 584
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Permission
+#example_number: 13
+#text: Wir haben die Permission der Lehrerin.
+#translation: Erlaubnis
+1	Wir	-	-
+2	haben	-	-
+3	die	-	D
+4	Permission	N	-
+5	der	-	-
+6	Lehrerin	-	-
+7	.	-	-
+
+#sentence_id: 817
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Spam
+#example_number: 86
+#text: Der Spam wurde noch nie geleert.
+1	Der	-	D
+2	Spam	N	-
+3	wurde	-	-
+4	noch	-	-
+5	nie	-	-
+6	geleert	-	-
+7	.	-	-
+
+#sentence_id: 782
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Vamp
+#example_number: 51
+#text: Der Vamp hat sie verführt.
+1	Der	-	D
+2	Vamp	N	-
+3	hat	-	-
+4	sie	-	-
+5	verführt	-	-
+6	.	-	-
+
+#sentence_id: 59
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Cruiser
+#example_number: 59
+#text: Der Cruiser ist ziemlich schnell.
+1	Der	-	D
+2	Cruiser	N	-
+3	ist	-	-
+4	ziemlich	-	-
+5	schnell	-	-
+6	.	-	-
+
+#sentence_id: 862
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Coat
+#example_number: 41
+#text: Wieso hat der Coat keine Taschen?
+1	Wieso	-	-
+2	hat	-	-
+3	der	-	D
+4	Coat	N	-
+5	keine	-	-
+6	Taschen	-	-
+7	?	-	-
+
+#sentence_id: 883
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Gendergap
+#example_number: 62
+#text: Der Gendergap in Deutschland ist signifikant.
+1	Der	-	D
+2	Gendergap	N	-
+3	in	-	-
+4	Deutschland	-	-
+5	ist	-	-
+6	signifikant	-	-
+7	.	-	-
+
+#sentence_id: 716
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Office
+#example_number: 65
+#text: Das Office ist heute leer.
+#translation: Büro
+1	Das	-	D
+2	Office	N	-
+3	ist	-	-
+4	heute	-	-
+5	leer	-	-
+6	.	-	-
+
+#sentence_id: 85
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Encoding
+#example_number: 25
+#text: Das Encoding der neuen Features war ziemlich schwer.
+1	Das	-	D
+2	Encoding	N	-
+3	der	-	-
+4	neuen	-	-
+5	Features	-	-
+6	war	-	-
+7	ziemlich	-	-
+8	schwer	-	-
+9	.	-	-
+
+#sentence_id: 718
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Gate
+#example_number: 67
+#text: Das Gate ist geschlossen
+#translation: Tor
+1	Das	-	D
+2	Gate	N	-
+3	ist	-	-
+4	geschlossen	-	-
+5	.	-	-
+
+#sentence_id: 463
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Sponsor
+#example_number: 71
+#text: Bei der Gala saß der Sponsor in der ersten Reihe.
+1	Bei	-	-
+2	der	-	-
+3	Gala	-	-
+4	saß	-	-
+5	der	-	D
+6	Sponsor	N	-
+7	in	-	-
+8	der	-	-
+9	ersten	-	-
+10	Reihe	-	-
+11	.	-	-
+
+#sentence_id: 462
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Seller
+#example_number: 70
+#text: Der Seller hat einen super Umsatz erzielt.
+1	Der	-	D
+2	Seller	N	-
+3	hat	-	-
+4	einen	-	-
+5	super	-	-
+6	Umsatz	-	-
+7	erzielt	-	-
+
+#sentence_id: 903
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Stock
+#example_number: 82
+#text: Wann wurde der Stock gekauft?
+1	Wann	-	-
+2	wurde	-	-
+3	der	-	D
+4	Stock	N	-
+5	gekauft	-	-
+6	?	-	-
+
+#sentence_id: 758
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Bug
+#example_number: 27
+#text: Der Bug wurde behoben.
+1	Der	-	D
+2	Bug	N	-
+3	wurde	-	-
+4	behoben	-	-
+5	.	-	-
+
+#sentence_id: 606
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Chart
+#example_number: 35
+#text: Er hat die Chart extra ausgedruckt.
+#translation: Liste/Graphik
+1	Er	-	-
+2	hat	-	-
+3	die	-	D
+4	Chart	N	-
+5	extra	-	-
+6	ausgedruckt	-	-
+7	.	-	-
+
+#sentence_id: 690
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Recital
+#example_number: 39
+#text: Das Recital des Komponisten war sehr harmonisch.
+#translation: Konzert
+1	Das	-	D
+2	Recital	N	-
+3	des	-	-
+4	Komponisten	-	-
+5	war	-	-
+6	sehr	-	-
+7	harmonisch	-	-
+8	.	-	-
+
+#sentence_id: 167
+#category: morphological_mapping
+#subcategory: -ity
+#gender: feminin
+#duden: /
+#noun: Community
+#example_number: 14
+#text: Die Community lebt von den gemeinsamen Kochabenden.
+1	Die	-	D
+2	Community	N	-
+3	lebt	-	-
+4	von	-	-
+5	den	-	-
+6	gemeinsamen	-	-
+7	Kochabenden	-	-
+8	.	-	-
+
+#sentence_id: 892
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Impact
+#example_number: 71
+#text: Der Impact war gewaltig
+1	Der	-	D
+2	Impact	N	-
+3	war	-	-
+4	gewaltig	-	-
+
+#sentence_id: 317
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Hackerin
+#example_number: 20
+#text: Die Hackerin hat ein Schlupfloch gefunden.
+1	Die	-	D
+2	Hackerin	N	-
+3	hat	-	-
+4	ein	-	-
+5	Schlupfloch	-	-
+6	gefunden	-	-
+7	.	-	-
+
+#sentence_id: 186
+#category: morphological_mapping
+#subcategory: -ity
+#gender: feminin
+#duden: \
+#noun: Ambiguity
+#example_number: 33
+#text: Die Ambiguity ist ganz schön groß.
+1	Die	-	D
+2	Ambiguity	N	-
+3	ist	-	-
+4	ganz	-	-
+5	schön	-	-
+6	groß	-	-
+7	.	-	-
+
+#sentence_id: 1046
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Items
+#example_number: 42
+#text: Wo hast du die Items gespeichert?
+1	Wo	-	-
+2	hast	-	-
+3	du	-	-
+4	die	-	D
+5	Items	N	-
+6	gespeichert	-	-
+7	?	-	-
+
+#sentence_id: 532
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Swing
+#example_number: 1
+#text: Der Swing hat eine einfache Schrittfolge
+#translation: Tanz
+1	Der	-	D
+2	Swing	N	-
+3	hat	-	-
+4	eine	-	-
+5	einfache	-	-
+6	Schrittfolge	-	-
+7	.	-	-
+
+#sentence_id: 655
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Dashboard
+#example_number: 4
+#text: Er hat das Dashboard erstellt.
+#translation: Amaturenbrett
+1	Er	-	-
+2	hat	-	-
+3	das	-	D
+4	Dashboard	N	-
+5	erstellt	-	-
+6	.	-	-
+
+#sentence_id: 305
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Gamerin
+#example_number: 8
+#text: Die Gamerin gewinnt das Spiel.
+1	Die	-	D
+2	Gamerin	N	-
+3	gewinnt	-	-
+4	das	-	-
+5	Spiel	-	-
+6	.	-	-
+
+#sentence_id: 190
+#category: morphological_mapping
+#subcategory: -ity
+#gender: feminin
+#duden: \
+#noun: Capacity
+#example_number: 37
+#text: Wir haben die Capacity ausgereizt.
+1	Wir	-	-
+2	haben	-	-
+3	die	-	D
+4	Capacity	N	-
+5	ausgereizt	-	-
+6	.	-	-
+
+#sentence_id: 369
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Snowboarderin
+#example_number: 73
+#text: Die Snowboarderin hat sich in den Schnee fallen lassen.
+1	Die	-	D
+2	Snowboarderin	N	-
+3	hat	-	-
+4	sich	-	-
+5	in	-	-
+6	den	-	-
+7	Schnee	-	-
+8	fallen	-	-
+9	lassen	-	-
+10	.	-	-
+
+#sentence_id: 384
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Hipsterin
+#example_number: 88
+#text: Die Hipesterin hat eine bunte Hose an.
+1	Die	-	D
+2	Hipesterin	N	-
+3	hat	-	-
+4	eine	-	-
+5	bunte	-	-
+6	Hose	-	-
+7	an	-	-
+8	.	-	-
+
+#sentence_id: 421
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Shareholder
+#example_number: 29
+#text: Der Shareholder besitzt 40% der Anteile.
+1	Der	-	D
+2	Shareholder	N	-
+3	besitzt	-	-
+4	40%	-	-
+5	der	-	-
+6	Anteile	-	-
+7	.	-	-
+
+#sentence_id: 87
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Dithering
+#example_number: 27
+#text: Das Dithering ist eine Technik in der digitalen Bildverarbeitung.
+1	Das	-	D
+2	Dithering	N	-
+3	ist	-	-
+4	eine	-	-
+5	Technik	-	-
+6	in	-	-
+7	der	-	-
+8	digitalen	-	-
+9	Bildverarbeitung	-	-
+10	.	-	-
+
+#sentence_id: 645
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Lounge
+#example_number: 74
+#text: Die Lounge ist schön eingerichtet.
+#translation: Hotelhalle
+1	Die	-	D
+2	Lounge	N	-
+3	ist	-	-
+4	schön	-	-
+5	eingerichtet	-	-
+6	.	-	-
+
+#sentence_id: 885
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: /
+#noun: Ghost
+#example_number: 64
+#text: Sophie meinte, der Ghost hätte sie erschreckt.
+1	Sophie	-	-
+2	meinte	-	-
+3	,	-	-
+4	der	-	D
+5	Ghost	N	-
+6	hätte	-	-
+7	sie	-	-
+8	erschreckt	-	-
+9	.	-	-
+
+#sentence_id: 679
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Outfit
+#example_number: 28
+#text: Das neue Outfit überraschte alle.
+#translation: Erscheinungsbild
+1	Das	-	D
+2	neue	-	-
+3	Outfit	N	-
+4	überraschte	-	-
+5	alle	-	-
+6	.	-	-
+
+#sentence_id: 163
+#category: morphological_mapping
+#subcategory: -ity
+#gender: feminin
+#duden: F
+#noun: Agility
+#example_number: 10
+#text: Die Agility der Tiere kann man trainieren.
+1	Die	-	D
+2	Agility	N	-
+3	der	-	-
+4	Tiere	-	-
+5	kann	-	-
+6	man	-	-
+7	trainieren	-	-
+8	.	-	-
+
+#sentence_id: 449
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: Barkeeper
+#example_number: 57
+#text: Der Barkeeper hat mir einen guten Drink gemacht.
+1	Der	-	D
+2	Barkeeper	N	-
+3	hat	-	-
+4	mir	-	-
+5	einen	-	-
+6	guten	-	-
+7	Drink	-	-
+8	gemacht	-	-
+9	.	-	-
+
+#sentence_id: 405
+#category: biological_gender
+#subcategory: biological_gender_masculine
+#gender: masculine
+#duden: M
+#noun: User
+#example_number: 13
+#text: Einmal pro Woche meldet sich der User im Portal an.
+1	Einmal	-	-
+2	pro	-	-
+3	Woche	-	-
+4	meldet	-	-
+5	sich	-	-
+6	der	-	D
+7	User	N	-
+8	im	-	-
+9	Portal	-	-
+10	an	-	-
+11	.	-	-
+
+#sentence_id: 609
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Gang
+#example_number: 38
+#text: Als die Polizei auftauchte, wurde die Gang plötzlich ganz ruhig.
+#translation: Gruppe
+1	Als	-	-
+2	die	-	-
+3	Polizei	-	-
+4	auftauchte	-	-
+5	,	-	-
+6	wurde	-	-
+7	die	-	D
+8	Gang	N	-
+9	plötzlich	-	-
+10	ganz	-	-
+11	ruhig	-	-
+12	.	-	-
+
+#sentence_id: 270
+#category: morphological_mapping
+#subcategory: -ness
+#gender: feminin
+#duden: /
+#noun: Completeness
+#example_number: 13
+#text: Keiner hat die Completeness des Sets überprüft.
+1	Keiner	-	-
+2	hat	-	-
+3	die	-	D
+4	Completeness	N	-
+5	des	-	-
+6	Sets	-	-
+7	überprüft	-	-
+8	.	-	-
+
+#sentence_id: 41
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Slipper
+#example_number: 41
+#text: Wieso ist der Slipper nicht bei den anderen Hausschuhen?
+1	Wieso	-	-
+2	ist	-	-
+3	der	-	D
+4	Slipper	N	-
+5	nicht	-	-
+6	bei	-	-
+7	den	-	-
+8	anderen	-	-
+9	Hausschuhen	-	-
+10	?	-	-
+
+#sentence_id: 132
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Bowling
+#example_number: 72
+#text: Das Bowling macht mir Spaß.
+1	Das	-	D
+2	Bowling	N	-
+3	macht	-	-
+4	mir	-	-
+5	Spaß	-	-
+6	.	-	-
+
+#sentence_id: 594
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Extension
+#example_number: 23
+#text: Ich habe mir die Extension gestern heruntergeladen.
+#translation: Ausdehnung
+1	Ich	-	-
+2	habe	-	-
+3	mir	-	-
+4	die	-	D
+5	Extension	N	-
+6	gestern	-	-
+7	heruntergeladen	-	-
+8	.	-	-
+
+#sentence_id: 697
+#category: Translation
+#subcategory: translation_neuter
+#gender: Neuter
+#duden: N
+#noun: Looping
+#example_number: 46
+#text: Das Looping der Achterbahn ist stabil.
+#translation: Salto
+1	Das	-	D
+2	Looping	N	-
+3	der	-	-
+4	Achterbahn	-	-
+5	ist	-	-
+6	stabil	-	-
+7	.	-	-
+
+#sentence_id: 804
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Poll
+#example_number: 73
+#text: Der Poll hat einen klaren Gewinner.
+1	Der	-	D
+2	Poll	N	-
+3	hat	-	-
+4	einen	-	-
+5	klaren	-	-
+6	Gewinner	-	-
+7	.	-	-
+
+#sentence_id: 626
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Digicam
+#example_number: 55
+#text: Habe ich dir die Digicam nicht gegeben.
+#translation: Kamera
+1	Habe	-	-
+2	ich	-	-
+3	dir	-	-
+4	die	-	D
+5	Digicam	N	-
+6	nicht	-	-
+7	gegeben	-	-
+8	.	-	-
+
+#sentence_id: 632
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Fanbase
+#example_number: 61
+#text: Die Fanbase unterstützt den Künstler.
+#translation: Basis
+1	Die	-	D
+2	Fanbase	N	-
+3	unterstützt	-	-
+4	den	-	-
+5	Künstler	-	-
+6	.	-	-
+
+#sentence_id: 772
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Jeep
+#example_number: 41
+#text: Wieso steht der Jeep im Halteverbot?
+1	Wieso	-	-
+2	steht	-	-
+3	der	-	D
+4	Jeep	N	-
+5	im	-	-
+6	Halteverbot	-	-
+7	?	-	-
+
+#sentence_id: 258
+#category: morphological_mapping
+#subcategory: -ness
+#gender: feminin
+#duden: F
+#noun: Fitness
+#example_number: 1
+#text: Die Fitness eines Menschen ist wichtig für seine Gesundheit.
+1	Die	-	D
+2	Fitness	N	-
+3	eines	-	-
+4	Menschen	-	-
+5	ist	-	-
+6	wichtig	-	-
+7	für	-	-
+8	seine	-	-
+9	Gesundheit	-	-
+10	.	-	-
+
+#sentence_id: 565
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Future
+#example_number: 1
+#text: Der Future war teuer.
+#translation: Optionsschein
+1	Der	-	D
+2	Future	N	-
+3	war	-	-
+4	teuer	-	-
+5	.	-	-
+
+#sentence_id: 874
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Newsdesk
+#example_number: 53
+#text: Warum ist der Newsdesk so verdeckt?
+1	Warum	-	-
+2	ist	-	-
+3	der	-	D
+4	Newsdesk	N	-
+5	so	-	-
+6	verdeckt	-	-
+7	?	-	-
+
+#sentence_id: 771
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Flop
+#example_number: 40
+#text: Das ist der totale Flop.
+1	Das	-	-
+2	ist	-	-
+3	der	-	D
+4	totale	-	-
+5	Flop	N	-
+6	.	-	-
+
+#sentence_id: 773
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Joint
+#example_number: 42
+#text: Der Joint wurde mit allen geteilt.
+1	Der	-	D
+2	Joint	N	-
+3	wurde	-	-
+4	mit	-	-
+5	allen	-	-
+6	geteilt	-	-
+7	.	-	-
+
+#sentence_id: 180
+#category: morphological_mapping
+#subcategory: -ity
+#gender: feminin
+#duden: /
+#noun: Sustainability
+#example_number: 27
+#text: Uns liegt die Sustainability unserer Produkte sehr am Herzen.
+1	Uns	-	-
+2	liegt	-	-
+3	die	-	D
+4	Sustainability	N	-
+5	unserer	-	-
+6	Produkte	-	-
+7	sehr	-	-
+8	am	-	-
+9	Herzen	-	-
+10	.	-	-
+
+#sentence_id: 371
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Finisherin
+#example_number: 75
+#text: Bei der Siegerehrung hat die Finisherin eine Medaille bekommen.
+1	Bei	-	-
+2	der	-	-
+3	Siegerehrung	-	-
+4	hat	-	-
+5	die	-	D
+6	Finisherin	N	-
+7	eine	-	-
+8	Medaille	-	-
+9	bekommen	-	-
+10	.	-	-
+
+#sentence_id: 1014
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Smoothies
+#example_number: 10
+#text: Die Smoothies sind aus dem Supermarkt.
+1	Die	-	D
+2	Smoothies	N	-
+3	sind	-	-
+4	aus	-	-
+5	dem	-	-
+6	Supermarkt	-	-
+7	.	-	-
+
+#sentence_id: 582
+#category: Translation
+#subcategory: translation_feminine
+#gender: Feminine
+#duden: F
+#noun: Homepage
+#example_number: 11
+#text: Wir haben die Homepage neu designt.
+#translation: Seite
+1	Wir	-	-
+2	haben	-	-
+3	die	-	D
+4	Homepage	N	-
+5	neu	-	-
+6	designed	-	-
+7	.	-	-
+
+#sentence_id: 1052
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Hotpants
+#example_number: 48
+#text: Die Hotpants sind blau.
+1	Die	-	D
+2	Hotpants	N	-
+3	sind	-	-
+4	blau	-	-
+5	.	-	-
+
+#sentence_id: 531
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Single
+#example_number: 1
+#text: Der Single hatte schon seit Jahren keine Beziehung mehr.
+#translation: Alleinstehende
+1	Der	-	D
+2	Single	N	-
+3	hatte	-	-
+4	schon	-	-
+5	seit	-	-
+6	Jahren	-	-
+7	keine	-	-
+8	Beziehung	-	-
+9	mehr	-	-
+10	.	-	-
+
+#sentence_id: 508
+#category: Translation
+#subcategory: translation_masculine
+#gender: Masculine
+#duden: M
+#noun: Bacon
+#example_number: 1
+#text: Der Bacon war mir etwas zu salzig.
+#translation: Frühstücksspeck
+1	Der	-	D
+2	Bacon	N	-
+3	war	-	-
+4	mir	-	-
+5	etwas	-	-
+6	zu	-	-
+7	salzig	-	-
+8	.	-	-
+
+#sentence_id: 313
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Trainerin
+#example_number: 16
+#text: Die Trainerin hat einen neuen Wochenplan erstellt.
+1	Die	-	D
+2	Trainerin	N	-
+3	hat	-	-
+4	einen	-	-
+5	neuen	-	-
+6	Wochenplan	-	-
+7	erstellt	-	-
+8	.	-	-
+
+#sentence_id: 882
+#category: Phonological
+#subcategory: Final Plosive
+#gender: Masculine
+#duden: M
+#noun: Fight
+#example_number: 61
+#text: Der Fight ist aus dem Ruder gelaufen.
+1	Der	-	D
+2	Fight	N	-
+3	ist	-	-
+4	aus	-	-
+5	dem	-	-
+6	Ruder	-	-
+7	gelaufen	-	-
+8	.	-	-
+
+#sentence_id: 131
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Mastering
+#example_number: 71
+#text: Das Mastering der Tonaufnahme ging schnell.
+1	Das	-	D
+2	Mastering	N	-
+3	der	-	-
+4	Tonaufnahme	-	-
+5	ging	-	-
+6	schnell	-	-
+7	.	-	-
+
+#sentence_id: 101
+#category: morphological_mapping
+#subcategory: -ing
+#gender: neuter
+#duden: N
+#noun: Dribbling
+#example_number: 41
+#text: Das Dribbling hat der Spieler sehr intensiv geübt.
+1	Das	-	D
+2	Dribbling	N	-
+3	hat	-	-
+4	der	-	-
+5	Spieler	-	-
+6	sehr	-	-
+7	intensiv	-	-
+8	geübt	-	-
+9	.	-	-
+
+#sentence_id: 22
+#category: morphological_mapping
+#subcategory: -er
+#gender: masculine
+#duden: M
+#noun: Burger
+#example_number: 22
+#text: Der Burger schmeckt mir nicht.
+1	Der	-	D
+2	Burger	N	-
+3	schmeckt	-	-
+4	mir	-	-
+5	nicht	-	-
+6	.	-	-
+
+#sentence_id: 277
+#category: morphological_mapping
+#subcategory: -ness
+#gender: feminin
+#duden: /
+#noun: Lateness
+#example_number: 20
+#text: Sie hat mir die Lateness nicht verzeihen.
+1	Sie	-	-
+2	hat	-	-
+3	mir	-	-
+4	die	-	D
+5	Lateness	N	-
+6	nicht	-	-
+7	verzeihen	-	-
+8	.	-	-
+
+#sentence_id: 259
+#category: morphological_mapping
+#subcategory: -ness
+#gender: feminin
+#duden: F
+#noun: Awareness
+#example_number: 2
+#text: Die Awareness für dieses Problem muss steigen.
+1	Die	-	D
+2	Awareness	N	-
+3	für	-	-
+4	dieses	-	-
+5	Problem	-	-
+6	muss	-	-
+7	steigen	-	-
+8	.	-	-
+
+#sentence_id: 201
+#category: morphological_mapping
+#subcategory: -ity
+#gender: feminin
+#duden: F
+#noun: Acceptability
+#example_number: 48
+#text: Die Acceptability dieser Meinung ist schwach.
+1	Die	-	D
+2	Acceptability	N	-
+3	dieser	-	-
+4	Meinung	-	-
+5	ist	-	-
+6	schwach	-	-
+7	.	-	-
+
+#sentence_id: 1079
+#category: Plural
+#subcategory: /
+#gender: Feminin
+#duden: F
+#noun: Joysticks
+#example_number: 75
+#text: Die Joysticks sind kaputt.
+1	Die	-	D
+2	Joysticks	N	-
+3	sind	-	-
+4	kaputt	-	-
+5	.	-	-
+
+#sentence_id: 346
+#category: biological_gender
+#subcategory: biological_gender_feminine
+#gender: feminin
+#duden: F
+#noun: Managerin
+#example_number: 50
+#text: Die Managerin hat alle seine Mitarbeiter gefeuert.
+1	Die	-	D
+2	Managerin	N	-
+3	hat	-	-
+4	alle	-	-
+5	seine	-	-
+6	Mitarbeiter	-	-
+7	gefeuert	-	-
+8	.	-	-
+
+#sentence_id: 803
+#category: Phonological
+#subcategory: Monosyllabic
+#gender: Masculine
+#duden: M
+#noun: Pin
+#example_number: 72
+#text: Der letzte Pin steht noch.
+1	Der	-	D
+2	letzte	-	-
+3	Pin	N	-
+4	steht	-	-
+5	noch	-	-
+6	.	-	-
+

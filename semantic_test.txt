@@ -1,0 +1,854 @@
+#sentence_id: 914
+#category: Semantic Categories
+#subcategory: Natural Element
+#gender: Masculine
+#duden: M
+#noun: Smog
+#example_number: 3
+#text: Der Smog behindert die Sicht.
+1	Der	-	D
+2	Smog	N	-
+3	behindert	-	-
+4	die	-	-
+5	Sicht	-	-
+6	.	-	-
+
+#sentence_id: 915
+#category: Semantic Categories
+#subcategory: Natural Element
+#gender: Masculine
+#duden: M
+#noun: Jetstream
+#example_number: 4
+#text: Der Jetstream verkürzt die Flugzeit.
+1	Der	-	D
+2	Jetstream	N	-
+3	verkürzt	-	-
+4	die	-	-
+5	Flugzeit	-	-
+6	.	-	-
+
+#sentence_id: 917
+#category: Semantic Categories
+#subcategory: Natural Element
+#gender: Masculine
+#duden: M
+#noun: Grit
+#example_number: 6
+#text: Der Grit legt sich auf allen Oberflächen nieder.
+1	Der	-	D
+2	Grit	N	-
+3	legt	-	-
+4	sich	-	-
+5	auf	-	-
+6	allen	-	-
+7	Oberflächen	-	-
+8	nieder	-	-
+9	.	-	-
+
+#sentence_id: 919
+#category: Semantic Categories
+#subcategory: Natural Element
+#gender: Masculine
+#duden: M
+#noun: Taifun
+#example_number: 8
+#text: Der Taifun hat alles verwüstet.
+1	Der	-	D
+2	Taifun	N	-
+3	hat	-	-
+4	alles	-	-
+5	verwüstet	-	-
+6	.	-	-
+
+#sentence_id: 920
+#category: Semantic Categories
+#subcategory: Natural Element
+#gender: Masculine
+#duden: M
+#noun: Tornado
+#example_number: 9
+#text: Wir dachten alle, der Tornado würde an uns vorbeiziehen.
+1	Wir	-	-
+2	dachten	-	-
+3	alle	-	-
+4	,	-	-
+5	der	-	D
+6	Tornado	N	-
+7	würde	-	-
+8	an	-	-
+9	uns	-	-
+10	vorbeiziehen	-	-
+11	.	-	-
+
+#sentence_id: 921
+#category: Semantic Categories
+#subcategory: Natural Element
+#gender: Masculine
+#duden: M
+#noun: Billzard
+#example_number: 10
+#text: Der Wetterdienst meinte, der Blizzard trifft den Norden der USA.
+1	Der	-	-
+2	Wetterdienst	-	-
+3	meinte	-	-
+4	,	-	-
+5	der	-	D
+6	Billzard	N	-
+7	trifft	-	-
+8	den	-	-
+9	Norden	-	-
+10	der	-	-
+11	USA	-	-
+12	.	-	-
+
+#sentence_id: 922
+#category: Semantic Categories
+#subcategory: Natural Element
+#gender: Masculine
+#duden: M
+#noun: Zyklon
+#example_number: 11
+#text: Der Zyklon hat uns das Dach vom Haus gerissen.
+1	Der	-	D
+2	Zyklon	N	-
+3	hat	-	-
+4	uns	-	-
+5	das	-	-
+6	Dach	-	-
+7	vom	-	-
+8	Haus	-	-
+9	gerissen	-	-
+10	.	-	-
+
+#sentence_id: 925
+#category: Semantic Categories
+#subcategory: Natural Element
+#gender: Masculine
+#duden: M
+#noun: Fog
+#example_number: 14
+#text: Man kann gar nichts sehen, der Fog vernebelt die Sicht.
+1	Man	-	-
+2	kann	-	-
+3	gar	-	-
+4	nichts	-	-
+5	sehen	-	-
+6	,	-	-
+7	der	-	D
+8	Fog	N	-
+9	vernebelt	-	-
+10	die	-	-
+11	Sicht	-	-
+12	.	-	-
+
+#sentence_id: 927
+#category: Semantic Categories
+#subcategory: Natural Element
+#gender: Masculine
+#duden: M
+#noun: Stream
+#example_number: 16
+#text: Der Stream reißt alles mit sich.
+1	Der	-	D
+2	Stream	N	-
+3	reißt	-	-
+4	alles	-	-
+5	mit	-	-
+6	sich	-	-
+7	.	-	-
+
+#sentence_id: 928
+#category: Semantic Categories
+#subcategory: Natural Element
+#gender: Masculine
+#duden: M
+#noun: Monsun
+#example_number: 17
+#text: Der Monsun steht uns noch bevor.
+1	Der	-	D
+2	Monsun	N	-
+3	steht	-	-
+4	uns	-	-
+5	noch	-	-
+6	bevor	-	-
+7	.	-	-
+
+#sentence_id: 929
+#category: Semantic Categories
+#subcategory: Natural Element
+#gender: Masculine
+#duden: M
+#noun: River
+#example_number: 18
+#text: Sie meinten, der River hätte Hochwasser.
+1	Sie	-	-
+2	meinten	-	-
+3	,	-	-
+4	der	-	D
+5	River	N	-
+6	hätte	-	-
+7	Hochwasser	-	-
+8	.	-	-
+
+#sentence_id: 936
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N
+#noun: Touchpad
+#example_number: 5
+#text: Das Touchpad reagiert nicht.
+1	Das	-	D
+2	Touchpad	N	-
+3	reagiert	-	-
+4	nicht	-	-
+5	.	-	-
+
+#sentence_id: 937
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N
+#noun: Trackpad
+#example_number: 6
+#text: Das Trackpad ist hochsensibel.
+1	Das	-	D
+2	Trackpad	N	-
+3	ist	-	-
+4	hochsensibel	-	-
+5	.	-	-
+
+#sentence_id: 938
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N
+#noun: Headset
+#example_number: 7
+#text: Er hat sich das Headset gestern erst gekauft.
+1	Er	-	-
+2	hat	-	-
+3	sich	-	-
+4	das	-	D
+5	Headset	N	-
+6	gestern	-	-
+7	erst	-	-
+8	gekauft	-	-
+9	.	-	-
+
+#sentence_id: 939
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N
+#noun: Display
+#example_number: 8
+#text: Wir haben das Display reparieren lassen.
+1	Wir	-	-
+2	haben	-	-
+3	das	-	D
+4	Display	N	-
+5	reparieren	-	-
+6	lassen	-	-
+7	.	-	-
+
+#sentence_id: 940
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N
+#noun: Gadget
+#example_number: 9
+#text: Sie hat das neue Gadget schon ausprobiert.
+1	Sie	-	-
+2	hat	-	-
+3	das	-	D
+4	neue	-	-
+5	Gadget	N	-
+6	schon	-	-
+7	ausprobiert	-	-
+8	.	-	-
+
+#sentence_id: 942
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N
+#noun: Tool
+#example_number: 11
+#text: Das Tool hilft uns bei vielen Aufgaben.
+1	Das	-	D
+2	Tool	N	-
+3	hilft	-	-
+4	uns	-	-
+5	bei	-	-
+6	vielen	-	-
+7	Aufgaben	-	-
+8	.	-	-
+
+#sentence_id: 943
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N/M
+#noun: Radar
+#example_number: 12
+#text: Das Radar zeigt nichts an.
+1	Das	-	D
+2	Radar	N	-
+3	zeigt	-	-
+4	nichts	-	-
+5	an	-	-
+6	.	-	-
+
+
+#sentence_id: 955
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N
+#noun: Tablet
+#example_number: 24
+#text: Der Schüler hat das Tablet fallen lassen.
+1	Der	-	-
+2	Schüler	-	-
+3	hat	-	-
+4	das	-	D
+5	Tablet	N	-
+6	fallen	-	-
+7	lassen	-	-
+8	.	-	-
+
+#sentence_id: 959
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N
+#noun: Widget
+#example_number: 28
+#text: Mir wird das Widget nicht angezeigt.
+1	Mir	-	-
+2	wird	-	-
+3	das	-	D
+4	Widget	N	-
+5	nicht	-	-
+6	angezeigt	-	-
+7	.	-	-
+
+#sentence_id: 963
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N
+#noun: Radio
+#example_number: 32
+#text: Wir haben uns das neue Radio gestern erst gekauft.
+1	Wir	-	-
+2	haben	-	-
+3	uns	-	-
+4	das	-	D
+5	neue	-	-
+6	Radio	N	-
+7	gestern	-	-
+8	erst	-	-
+9	gekauft	-	-
+10	.	-	-
+
+#sentence_id: 965
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N
+#noun: Dashboard
+#example_number: 34
+#text: Hat er sich das Dashboard nicht genau angeschaut?
+1	Hat	-	-
+2	er	-	-
+3	sich	-	-
+4	das	-	D
+5	Dashboard	N	-
+6	nicht	-	-
+7	genau	-	-
+8	angeschaut	-	-
+9	?	-	-
+
+#sentence_id: 966
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: /
+#noun: Phone
+#example_number: 35
+#text: Er hat ihm das Phone weggenommen
+1	Er	-	-
+2	hat	-	-
+3	ihm	-	-
+4	das	-	D
+5	Phone	N	-
+6	weggenommen	-	-
+
+#sentence_id: 967
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N
+#noun: Handy
+#example_number: 36
+#text: Das Handy ist neu.
+1	Das	-	D
+2	Handy	N	-
+3	ist	-	-
+4	neu	-	-
+5	.	-	-
+
+#sentence_id: 968
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N
+#noun: GPS
+#example_number: 37
+#text: Das GPS funktioniert hier nicht.
+1	Das	-	D
+2	GPS	N	-
+3	funktioniert	-	-
+4	hier	-	-
+5	nicht	-	-
+6	.	-	-
+
+#sentence_id: 972
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N
+#noun: Motherboard
+#example_number: 41
+#text: Das Motherboard ist alt.
+1	Das	-	D
+2	Motherboard	N	-
+3	ist	-	-
+4	alt	-	-
+5	.	-	-
+
+#sentence_id: 973
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: /
+#noun: Airplane
+#example_number: 42
+#text: Ich gabe gehört, dass das Airplane abgestürzt ist.
+1	Ich	-	-
+2	gabe	-	-
+3	gehört	-	-
+4	,	-	-
+5	dass	-	-
+6	das	-	D
+7	Airplane	N	-
+8	abgestürzt	-	-
+9	ist	-	-
+10	.	-	-
+
+#sentence_id: 975
+#category: Semantic Categories
+#subcategory: Technology
+#gender: Neuter
+#duden: N
+#noun: Keyboard
+#example_number: 44
+#text: Wieso ist das Keyboard nicht angeschlossen.
+1	Wieso	-	-
+2	ist	-	-
+3	das	-	D
+4	Keyboard	N	-
+5	nicht	-	-
+6	angeschlossen	-	-
+7	.	-	-
+
+#sentence_id: 976
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Party
+#example_number: 1
+#text: Die Party ging bis vier Uhr morgens.
+1	Die	-	D
+2	Party	N	-
+3	ging	-	-
+4	bis	-	-
+5	vier	-	-
+6	Uhr	-	-
+7	morgens	-	-
+8	.	-	-
+
+#sentence_id: 977
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Show
+#example_number: 2
+#text: Wir haben uns die Show bis zum Ende angesehen.
+1	Wir	-	-
+2	haben	-	-
+3	uns	-	-
+4	die	-	D
+5	Show	N	-
+6	bis	-	-
+7	zum	-	-
+8	Ende	-	-
+9	angesehen	-	-
+10	.	-	-
+
+#sentence_id: 978
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Session
+#example_number: 3
+#text: Die Session beginnt gleich.
+1	Die	-	D
+2	Session	N	-
+3	beginnt	-	-
+4	gleich	-	-
+5	.	-	-
+
+#sentence_id: 979
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Performance
+#example_number: 4
+#text: Keiner fand die Performance besonders gut.
+1	Keiner	-	-
+2	fand	-	-
+3	die	-	D
+4	Performance	N	-
+5	besonders	-	-
+6	gut	-	-
+7	.	-	-
+
+#sentence_id: 980
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Preview
+#example_number: 5
+#text: Wir haben uns die Preview im Kino angesehen.
+1	Wir	-	-
+2	haben	-	-
+3	uns	-	-
+4	die	-	D
+5	Preview	N	-
+6	im	-	-
+7	Kino	-	-
+8	angesehen	-	-
+9	.	-	-
+
+#sentence_id: 982
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Inauguration
+#example_number: 7
+#text: Die Inauguration wurde live übertragen.
+1	Die	-	D
+2	Inauguration	N	-
+3	wurde	-	-
+4	live	-	-
+5	übertragen	-	-
+6	.	-	-
+
+#sentence_id: 983
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Rally
+#example_number: 8
+#text: Die Rally hat ziemlich lang gedauert.
+1	Die	-	D
+2	Rally	N	-
+3	hat	-	-
+4	ziemlich	-	-
+5	lang	-	-
+6	gedauert	-	-
+7	.	-	-
+
+#sentence_id: 984
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Surpriseparty
+#example_number: 9
+#text: Wir haben die Surpriseparty schon Wochen im Voraus geplant.
+1	Wir	-	-
+2	haben	-	-
+3	die	-	D
+4	Surpriseparty	N	-
+5	schon	-	-
+6	Wochen	-	-
+7	im	-	-
+8	Voraus	-	-
+9	geplant	-	-
+10	.	-	-
+
+#sentence_id: 985
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Beachparty
+#example_number: 10
+#text: Keiner hat sie auf die Beachparty eingeladen.
+1	Keiner	-	-
+2	hat	-	-
+3	sie	-	-
+4	auf	-	-
+5	die	-	D
+6	Beachparty	N	-
+7	eingeladen	-	-
+8	.	-	-
+
+#sentence_id: 986
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Championship
+#example_number: 11
+#text: Keiner von uns hat sich die Championship angesehen.
+1	Keiner	-	-
+2	von	-	-
+3	uns	-	-
+4	hat	-	-
+5	sich	-	-
+6	die	-	D
+7	Championship	N	-
+8	angesehen	-	-
+9	.	-	-
+
+#sentence_id: 987
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Happy-hour
+#example_number: 12
+#text: Wir haben die Happy-Hour ausgenutzt.
+1	Wir	-	-
+2	haben	-	-
+3	die	-	D
+4	Happy-Hour	N	-
+5	ausgenutzt	-	-
+6	.	-	-
+
+#sentence_id: 988
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Rushhour
+#example_number: 13
+#text: Die Rushhour sorgt für Frustration.
+1	Die	-	D
+2	Rushhour	N	-
+3	sorgt	-	-
+4	für	-	-
+5	Frustration	-	-
+6	.	-	-
+
+#sentence_id: 990
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Castingshow
+#example_number: 15
+#text: Die Castingshow kommt jeden Donnerstag.
+1	Die	-	D
+2	Castingshow	N	-
+3	kommt	-	-
+4	jeden	-	-
+5	Donnerstag	-	-
+6	.	-	-
+
+#sentence_id: 991
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F/M
+#noun: Superbowl
+#example_number: 16
+#text: Die Superbowl findet in den USA statt.
+1	Die	-	D
+2	Superbowl	N	-
+3	findet	-	-
+4	in	-	-
+5	den	-	-
+6	USA	-	-
+7	statt	-	-
+8	.	-	-
+
+#sentence_id: 992
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Charity
+#example_number: 17
+#text: Die Charity findet heute Abend statt.
+1	Die	-	D
+2	Charity	N	-
+3	findet	-	-
+4	heute	-	-
+5	Abend	-	-
+6	statt	-	-
+7	.	-	-
+
+#sentence_id: 995
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: F
+#noun: Convention
+#example_number: 21
+#text: Die Convention findet einmal im Jahr statt.
+1	Die	-	D
+2	Convention	N	-
+3	findet	-	-
+4	einmal	-	-
+5	im	-	-
+6	Jahr	-	-
+7	statt	-	-
+8	.	-	-
+
+#sentence_id: 996
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: /
+#noun: Fair
+#example_number: 22
+#text: Wir haben die Fair besucht.
+1	Wir	-	-
+2	haben	-	-
+3	die	-	D
+4	Fair	N	-
+5	besucht	-	-
+6	.	-	-
+
+#sentence_id: 997
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: \
+#noun: Lecture
+#example_number: 23
+#text: Ich fand die Lecture interessant.
+1	Ich	-	-
+2	fand	-	-
+3	die	-	D
+4	Lecture	N	-
+5	interessant	-	-
+6	.	-	-
+
+#sentence_id: 998
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: /
+#noun: Auction
+#example_number: 24
+#text: Die Auction war heute Vormittag.
+1	Die	-	D
+2	Auction	N	-
+3	war	-	-
+4	heute	-	-
+5	Vormittag	-	-
+6	.	-	-
+
+#sentence_id: 999
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: /
+#noun: Fashionweek
+#example_number: 25
+#text: Die Fashionweek ist in Paris.
+1	Die	-	D
+2	Fashionweek	N	-
+3	ist	-	-
+4	in	-	-
+5	Paris	-	-
+6	.	-	-
+
+#sentence_id: 1001
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: \
+#noun: Masterclass
+#example_number: 27
+#text: Die Masterclass kann man sich online ansehen.
+1	Die	-	D
+2	Masterclass	N	-
+3	kann	-	-
+4	man	-	-
+5	sich	-	-
+6	online	-	-
+7	ansehen	-	-
+8	.	-	-
+
+#sentence_id: 1002
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: \
+#noun: Assembly
+#example_number: 28
+#text: Die Assembly war heute früh.
+1	Die	-	D
+2	Assembly	N	-
+3	war	-	-
+4	heute	-	-
+5	früh	-	-
+6	.	-	-
+
+#sentence_id: 1003
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: \
+#noun: Paneldiscussion
+#example_number: 29
+#text: Hast du dir die Paneldiscussion angehört?
+1	Hast	-	-
+2	du	-	-
+3	dir	-	-
+4	die	-	D
+5	Paneldiscussion	N	-
+6	angehört	-	-
+7	?	-	-
+
+#sentence_id: 1004
+#category: Semantic Categories
+#subcategory: Events
+#gender: Feminin
+#duden: \
+#noun: Graduation
+#example_number: 30
+#text: Die Graduation war am Samstag.
+1	Die	-	D
+2	Graduation	N	-
+3	war	-	-
+4	am	-	-
+5	Samstag	-	-
+6	.	-	-
